@@ -20,10 +20,13 @@ TOPICS = {
     "vocab": "Open-vocabulary perception",
     "instances": "Instance boundaries and panoptic occupancy",
     "generalization": "Generalization and robustness",
+    "cooperation": "Cooperative perception and communication",
 }
 PRIORITY = "CVPR|ICCV|ECCV|NeurIPS|ICML|ICLR|AAAI|IJCAI|IEEE TPAMI|IJCV|IEEE TIP|IEEE TCSVT|IEEE T-RO|RSS|CoRL".split("|")
 TASKS = {"3D": "3D occupancy prediction", "SSC": "Semantic scene completion",
          "4D": "4D perception and occupancy flow", "Forecast": "Occupancy forecasting and world models",
+         "Generation": "Occupancy generation and simulation", "Embodied": "Indoor and embodied occupancy",
+         "Completion": "Geometric LiDAR completion", "Related": "Occupancy compression and downstream uses",
          "Baseline": "Related baselines"}
 UNPUBLISHED = {"arXiv", "Report"}
 
@@ -52,6 +55,8 @@ def validate(papers, results):
         ids[key] = p
         require(p["paper"].startswith("https://") and p["paper"] not in urls, key)
         urls.add(p["paper"])
+        if p.get("evidence"):
+            require(p["evidence"].startswith("https://"), key)
         require(p["task"] in TASKS and 1990 <= p["year"] <= 2100, key)
         require(p["topics"] and set(p["topics"]) <= TOPICS.keys(), key)
         require(len(set(p["topics"])) == len(p["topics"]), key)
@@ -85,6 +90,11 @@ def link(p):
     return f"[{p['method']}]({p['paper']})"
 
 
+def venue(p):
+    label = f"{p['venue']} {p['year']}"
+    return f"[{label}]({p['evidence']})" if p.get("evidence") else label
+
+
 def code(p):
     repo = p["repo"]
     if not repo:
@@ -101,7 +111,7 @@ def table(head, rows):
 
 def method_table(group):
     return table(["Method", "Publication", "Input", "Problem", "Key idea", "Representation", "Code"],
-                 [(link(p), f"{p['venue']} {p['year']}", p["modality"], p["problem"],
+                 [(link(p), venue(p), p["modality"], p["problem"],
                    p["idea"], p["representation"], code(p)) for p in group])
 
 
@@ -113,6 +123,7 @@ def overview(papers, results):
            "A problem-oriented reading list for autonomous driving. Each method links to the paper. "
            "The problem column condenses its abstract, and the next column explains the proposed solution.",
            f"**{len(papers)} papers** · **{implementations} entries with code** · **{len(results)} benchmark configurations**",
+           "[Conference tracker](Conferences.md) · [Candidates](Candidates.md) · "
            "[By research problem](Research_Problems.md) · [Leaderboard](Leaderboard.md) · "
            "[Surveys](#surveys) · [Datasets](#benchmarks-and-datasets) · [Contributing](CONTRIBUTING.md)",
            "## Latest updates",
@@ -123,6 +134,12 @@ def overview(papers, results):
            "**Links** · Code = public implementation, Project = project page only, "
            "Related = related code or baseline, — = no verified public repository. Stars update via Shields.io."]
     groups = {}
+    highlights = []
+    for conf in ("AAAI", "ICLR"):
+        group = [p for p in papers if p["venue"] == conf and p["year"] == latest_year(papers)]
+        if group:
+            highlights.append(f"[{conf} {group[0]['year']} · {len(group)} papers](Conferences.md#{conf.lower()}-{group[0]['year']})")
+    out.insert(5, " · ".join(highlights))
     for task, title in TASKS.items():
         group = [p for p in papers if p["task"] == task and p["venue"] not in UNPUBLISHED]
         if group:
@@ -152,6 +169,33 @@ def overview(papers, results):
             ("[OpenOccupancy](https://arxiv.org/abs/2303.03991)", "Dense surrounding semantic occupancy on nuScenes", "[Data and tools](https://github.com/JeffWang987/OpenOccupancy)"),
             ("[Cam4DOcc](https://arxiv.org/abs/2311.17663)", "Camera-only forecasting of future occupancy", "[Data and tools](https://github.com/haomo-ai/Cam4DOcc)")]),
         "[Compare reported configurations](Leaderboard.md) · [Paper metadata](data/papers.json) · [Benchmark data](data/benchmarks.json)"])
+    return out
+
+
+def latest_year(papers):
+    return max(p["year"] for p in papers if p["venue"] in {"AAAI", "ICLR"})
+
+
+def conferences(papers):
+    out = ["# Conference tracker", "[Catalogue](README.md) · [Unreviewed candidates](Candidates.md)",
+           "The tables cover all tasks in this catalogue. Click the venue to check its evidence. "
+           "AAAI 2027 entries use authors’ acceptance statements on arXiv pending the full proceedings. "
+           "ICLR 2027 links point to the decision notes. We matched forum and decision IDs from "
+           "[the decision export](https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions) "
+           "and [the accepted-paper index](https://github.com/23whguo/iclr-2027-accepted-papers). "
+           "Both reflect OpenReview data. Conditional offers and unconfirmed submissions are excluded.",
+           "The daily scan uses public metadata from arXiv, Crossref and conference programs. "
+           "Coverage depends on when each source publishes its records. Missing papers can be submitted through a pull request."]
+    groups = defaultdict(list)
+    for p in papers:
+        if p["venue"] in PRIORITY and not p["venue"].startswith("IEEE ") and p["venue"] != "IJCV":
+            groups[p["year"], p["venue"]].append(p)
+    keys = sorted(groups, key=lambda k: (-k[0], k[1]))
+    out.insert(2, " · ".join(f"[{v} {y}](#{v.lower()}-{y})" for y, v in keys))
+    for key in keys:
+        group = groups[key]
+        out.extend([f"## {key[1]} {key[0]}", table(["Method", "Venue", "Task", "Problem", "Key idea", "Code"],
+            [(link(p), venue(p), TASKS[p["task"]], p["problem"], p["idea"], code(p)) for p in group])])
     return out
 
 
@@ -206,6 +250,7 @@ def main():
     results = read("benchmarks")
     validate(papers, results)
     pages = {"README.md": overview(papers, results), "Research_Problems.md": problems(papers),
+             "Conferences.md": conferences(papers),
              "Leaderboard.md": leaderboard(results)}
     for path, blocks in pages.items():
         body = "\n\n".join(blocks) + "\n"
@@ -214,7 +259,10 @@ def main():
             if target.startswith("#"):
                 require(target[1:] in anchors, target)
             elif not target.startswith("https://"):
-                require(target in pages or (ROOT / target).is_file(), target)
+                file, _, anchor = target.partition("#")
+                require(file in pages or (ROOT / file).is_file(), target)
+                if anchor:
+                    require(any(b.lower().replace(" ", "-") == "##-" + anchor for b in pages[file]), target)
         dest = ROOT / path
         if args.check:
             require(dest.exists() and dest.read_text(encoding="utf-8") == body, "Stale page " + path)

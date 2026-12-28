@@ -117,7 +117,7 @@
   },
   {
     "id": "streamocc",
-    "method": "StreamOcc",
+    "method": "StreamOcc (Moon)",
     "venue": "ECCV",
     "year": 2026,
     "paper": "https://arxiv.org/abs/2503.22087",
@@ -132,7 +132,9 @@
     ],
     "repo": "moonseokha/StreamOcc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "evidence": "https://github.com/moonseokha/StreamOcc",
+    "title": "Streaming Dense Voxel Representations for 3D Occupancy Prediction"
   },
   {
     "id": "pgocc",
@@ -152,7 +154,8 @@
     ],
     "repo": "yanchi-3dv/PG-Occ",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "evidence": "https://iclr.cc/virtual/2026/poster/10007596"
   },
   {
     "id": "daocc",
@@ -227,7 +230,8 @@
     ],
     "repo": "AutoLab-SAI-SJTU/FlowAD",
     "status": "Related",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "evidence": "https://iclr.cc/virtual/2026/poster/10007617"
   },
   {
     "id": "gf2",
@@ -324,7 +328,8 @@
     ],
     "repo": "cdb342/CausalOcc",
     "status": "Project",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "Semantic Causality-Aware Vision-Based 3D Occupancy Prediction"
   },
   {
     "id": "riocc",
@@ -439,7 +444,8 @@
     ],
     "repo": "getterupper/PreWorld",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "evidence": "https://iclr.cc/virtual/2025/poster/28213"
   },
   {
     "id": "cotr",
@@ -799,6 +805,463 @@
       "geometry"
     ],
     "repo": "NVlabs/FB-BEV",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "pado",
+    "method": "PaDO",
+    "venue": "AAAI",
+    "year": 2027,
+    "paper": "https://arxiv.org/abs/2612.16394",
+    "evidence": "https://arxiv.org/abs/2612.16394",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Object + voxel queries",
+    "problem": "Mismatch between object and voxel supervision",
+    "idea": "Update detection and occupancy queries together and feed their shared context back to images.",
+    "topics": [
+      "instances",
+      "geometry"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "rcg",
+    "method": "RCGOcc",
+    "venue": "AAAI",
+    "year": 2027,
+    "paper": "https://arxiv.org/abs/2612.21626",
+    "evidence": "https://arxiv.org/abs/2612.21626",
+    "task": "3D",
+    "modality": "C+R",
+    "representation": "Gaussians",
+    "problem": "Uneven geometric detail and temporal misalignment",
+    "idea": "Split Gaussians by scale, compensate for motion and merge within each scale group.",
+    "topics": [
+      "time",
+      "geometry",
+      "fusion"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "streamwu",
+    "method": "StreamOcc (Wu)",
+    "venue": "AAAI",
+    "year": 2027,
+    "paper": "https://arxiv.org/abs/2612.05243",
+    "evidence": "https://arxiv.org/abs/2612.05243",
+    "task": "Forecast",
+    "modality": "C + ego state",
+    "representation": "4D Gaussians",
+    "problem": "Accumulated errors and fixed output timestamps",
+    "idea": "Fit a continuous Gaussian field over the forecast interval and query it at arbitrary times.",
+    "topics": [
+      "time",
+      "cost"
+    ],
+    "repo": "jupwalker/StreamOcc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "cowm",
+    "method": "CoWM-Forecast",
+    "venue": "AAAI",
+    "year": 2027,
+    "paper": "https://arxiv.org/abs/2612.29959",
+    "evidence": "https://arxiv.org/abs/2612.29959",
+    "task": "Forecast",
+    "modality": "Multi-agent Occ",
+    "representation": "BEV tokens",
+    "problem": "Occluded and out-of-range regions in ego-only forecasts",
+    "idea": "Transmit compact token indices and propagate pose-aligned evidence from neighboring vehicles.",
+    "topics": [
+      "time",
+      "occlusion",
+      "cooperation"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "obsocc",
+    "method": "ObsOcc",
+    "venue": "AAAI",
+    "year": 2027,
+    "paper": "https://arxiv.org/abs/2612.18211",
+    "evidence": "https://arxiv.org/abs/2612.18211",
+    "task": "Embodied",
+    "modality": "Visual observations",
+    "representation": "Gaussians + voxels",
+    "problem": "Ambiguity between empty and unknown space",
+    "idea": "Model interactions along each ray and accumulate evidence in a streaming voxel map.",
+    "topics": [
+      "occlusion",
+      "geometry",
+      "time"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "vggtocc",
+    "method": "VGGT-Occ",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=hVrDl0zGtP",
+    "evidence": "https://openreview.net/forum?id=hVrDl0zGtP&noteId=IzDTtLfeWP",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Multiscale voxels",
+    "problem": "Projection geometry lost during cross-camera aggregation",
+    "idea": "Guide deformable attention with camera geometry and refine coarse features through gated fusion.",
+    "topics": [
+      "geometry",
+      "time"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "VGGT-Occ: Geometry-Guided Reasoning Across Views and Scales for 3D Semantic Occupancy Prediction"
+  },
+  {
+    "id": "gcollab",
+    "method": "GaussianCollab",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=XGEB8y8XOp",
+    "evidence": "https://openreview.net/forum?id=XGEB8y8XOp&noteId=b3L27STGBj",
+    "task": "3D",
+    "modality": "Multi-agent C",
+    "representation": "Gaussian tokens",
+    "problem": "Communication cost of dense features across agents",
+    "idea": "Match Gaussian anchors and transmit selected compressed semantic queries.",
+    "topics": [
+      "cooperation",
+      "cost"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "GaussianCollab: Communication-Efficient Latent Query Fusion via Tokenized Semantic Gaussians for Collaborative Occupancy Prediction"
+  },
+  {
+    "id": "bridge",
+    "method": "Bridge Transformer",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=EVGDt0sfcF",
+    "evidence": "https://openreview.net/forum?id=EVGDt0sfcF&noteId=KMFqPcZYqt",
+    "task": "3D",
+    "modality": "Multi-agent",
+    "representation": "Semantic Gaussians",
+    "problem": "Single-view errors propagated by ego-centered fusion",
+    "idea": "Refine every agent with inter-agent and local attention before decoding the ego grid.",
+    "topics": [
+      "cooperation",
+      "geometry"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "Bridge Transformer: Beyond Ego-Centered Fusion in Collaborative Semantic Occupancy Prediction"
+  },
+  {
+    "id": "infra",
+    "method": "InfraWorld",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=cdEhL4sZlE",
+    "evidence": "https://openreview.net/forum?id=cdEhL4sZlE&noteId=AqJ0fOd3rg",
+    "task": "Forecast",
+    "modality": "Occ",
+    "representation": "BEV + motion queries",
+    "problem": "Sparse local motion within a stable roadside scene",
+    "idea": "Track motion with persistent queries and update the global BEV state selectively.",
+    "topics": [
+      "time",
+      "instances"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "InfraWorld: Motion-Aware World Modeling for Roadside 4D Occupancy Forecasting"
+  },
+  {
+    "id": "evoworld",
+    "method": "EvoWorld",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=4D9gkWAVWM",
+    "evidence": "https://openreview.net/forum?id=4D9gkWAVWM&noteId=k3EtKWHe2s",
+    "task": "Forecast",
+    "modality": "C",
+    "representation": "4D Gaussians",
+    "problem": "Fixed-step forecasts limit temporal flexibility",
+    "idea": "Predict Gaussian shape, velocity and temporal support once for parallel queries at arbitrary times.",
+    "topics": [
+      "time",
+      "cost"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "EvoWorld: Evolving Gaussians for 4D Occupancy Forecasting and Motion Planning"
+  },
+  {
+    "id": "kio",
+    "method": "KIO-World",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=JLbPhgsExJ",
+    "evidence": "https://openreview.net/forum?id=JLbPhgsExJ&noteId=sExuieuUn1",
+    "task": "Forecast",
+    "modality": "C",
+    "representation": "Sparse anchors",
+    "problem": "Misaligned historical sampling across forecast horizons",
+    "idea": "Share a kinematic state across time and refine anchor pose separately from point geometry.",
+    "topics": [
+      "time",
+      "geometry"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "KIO-World: A Kinematics-Informed Sparse Occupancy World Model"
+  },
+  {
+    "id": "occsim",
+    "method": "OccSim",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=3xacAhxAf0",
+    "evidence": "https://openreview.net/forum?id=3xacAhxAf0&noteId=LPY3C4MHZI",
+    "task": "Generation",
+    "modality": "Initial frame + actions",
+    "representation": "Occupancy grids",
+    "problem": "Dependence on continuous driving logs and HD maps",
+    "idea": "Roll out static geometry with rigid transforms and populate it with reactive agents.",
+    "topics": [
+      "time",
+      "labels"
+    ],
+    "repo": "Orbis36/OccSim",
+    "status": "Project",
+    "updated": "2026-12-28",
+    "title": "OccSim: Multi-kilometer Driving Simulation with Long-horizon Occupancy World Models"
+  },
+  {
+    "id": "veoccpp",
+    "method": "VEOcc++",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=tHkXsjjuqN",
+    "evidence": "https://openreview.net/forum?id=tHkXsjjuqN&noteId=z3CJsGaIeP",
+    "task": "Embodied",
+    "modality": "Visual sequence",
+    "representation": "Sparse voxel map",
+    "problem": "Online updates and offline refinement of the same map",
+    "idea": "Maintain reliable voxel features online and reuse cached observations for global refinement.",
+    "topics": [
+      "geometry",
+      "time"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "VEOcc++: Learning Persistent Voxel Feature Maps for Embodied Online Semantic Occupancy Mapping and Offline Refinement"
+  },
+  {
+    "id": "sim2occ",
+    "method": "Sim2Occ",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=a7NQGF5DNR",
+    "evidence": "https://openreview.net/forum?id=a7NQGF5DNR&noteId=QRRVNSKPrY",
+    "task": "Embodied",
+    "modality": "Rendered views",
+    "representation": "Synthetic voxels",
+    "problem": "Limited scale of supervised indoor data",
+    "idea": "Align rendered views with synthetic occupancy labels for pretraining and transfer.",
+    "topics": [
+      "labels",
+      "generalization"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "Sim2Occ: Scaling Indoor Occupancy Pretraining with Unified Synthetic Supervision"
+  },
+  {
+    "id": "biocc",
+    "method": "BiOcc",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=cZLSlieb3M",
+    "evidence": "https://openreview.net/forum?id=cZLSlieb3M&noteId=v2HYSj6cI8",
+    "task": "Related",
+    "modality": "Occ",
+    "representation": "Geometry + labels",
+    "problem": "Bandwidth overhead of dense occupancy transmission",
+    "idea": "Use early semantic labels to code geometry and recovered geometry to code finer labels.",
+    "topics": [
+      "cost",
+      "cooperation"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "BiOcc: Bidirectional Context Modeling for Semantic Occupancy Compression"
+  },
+  {
+    "id": "beam",
+    "method": "BeamScene",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=hDLLRkfOGI",
+    "evidence": "https://openreview.net/forum?id=hDLLRkfOGI&noteId=hW9umLUY0M",
+    "task": "Completion",
+    "modality": "L",
+    "representation": "Point clouds",
+    "problem": "Sparse returns and hand-set visibility rules",
+    "idea": "Use the physical beam footprint to place points and select feature scales in one pass.",
+    "topics": [
+      "occlusion",
+      "geometry",
+      "cost"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "BeamScene: A Physically Consistent Framework with Beam-Footprint Geometry for 3D LiDAR Scene Completion"
+  },
+  {
+    "id": "lite",
+    "method": "LiTE",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=cJlLf6k9Vc",
+    "evidence": "https://openreview.net/forum?id=cJlLf6k9Vc&noteId=RJGr0wTIh0",
+    "task": "Completion",
+    "modality": "L",
+    "representation": "Latent trajectories",
+    "problem": "Repeated backbone calls in diffusion completion",
+    "idea": "Simulate intermediate denoising states within one backbone pass.",
+    "topics": [
+      "cost",
+      "geometry"
+    ],
+    "repo": "Chandery/LiTE-LiDAR-Trajectory-Evolution",
+    "status": "Code",
+    "updated": "2026-12-28",
+    "title": "Many Steps, One Pass: Latent Trajectory Simulation for Efficient LiDAR Scene Completion"
+  },
+  {
+    "id": "physdrive",
+    "method": "PhysDrive",
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=ogCWEINKKm",
+    "evidence": "https://openreview.net/forum?id=ogCWEINKKm&noteId=qAAR7Xkvv8",
+    "task": "Related",
+    "modality": "Vision + language",
+    "representation": "4D supervision",
+    "problem": "Weak supervision of intermediate driving features",
+    "idea": "Supervise internal geometry and dynamics with current and future occupancy during training.",
+    "topics": [
+      "labels",
+      "time"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28",
+    "title": "PhysDrive: A Physically Grounded Vision-Language Model for Driving Understanding and Planning"
+  },
+  {
+    "id": "s2go",
+    "method": "S2GO",
+    "venue": "ICLR",
+    "year": 2026,
+    "paper": "https://iclr.cc/virtual/2026/poster/10006487",
+    "evidence": "https://iclr.cc/virtual/2026/poster/10006487",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Sparse Gaussians",
+    "problem": "Dense representations slow temporal updates",
+    "idea": "Stream compact queries between frames and decode them into semantic Gaussians.",
+    "topics": [
+      "cost",
+      "time"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "occdriver",
+    "method": "OccDriver",
+    "venue": "ICLR",
+    "year": 2026,
+    "paper": "https://iclr.cc/virtual/2026/poster/10008686",
+    "evidence": "https://iclr.cc/virtual/2026/poster/10008686",
+    "task": "Related",
+    "modality": "Scene + agent context",
+    "representation": "Occupancy flow",
+    "problem": "Behavioral uncertainty in trajectory planning",
+    "idea": "Predict occupancy flow for candidate trajectories and refine each plan using future interactions.",
+    "topics": [
+      "time",
+      "instances"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "prophet",
+    "method": "OccProphet",
+    "venue": "ICLR",
+    "year": 2025,
+    "paper": "https://iclr.cc/virtual/2025/poster/27927",
+    "evidence": "https://iclr.cc/virtual/2025/poster/27927",
+    "task": "Forecast",
+    "modality": "C",
+    "representation": "4D voxels",
+    "problem": "Training and inference cost of occupancy forecasting",
+    "idea": "Aggregate historical features with an observer, predict future states and refine them.",
+    "topics": [
+      "time",
+      "cost"
+    ],
+    "repo": "JLChen-C/OccProphet",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "dynamiccity",
+    "method": "DynamicCity",
+    "venue": "ICLR",
+    "year": 2025,
+    "paper": "https://iclr.cc/virtual/2025/poster/29953",
+    "evidence": "https://iclr.cc/virtual/2025/poster/29953",
+    "task": "Generation",
+    "modality": "Scene conditions",
+    "representation": "HexPlane",
+    "problem": "Single-frame generation misses urban dynamics",
+    "idea": "Encode occupancy sequences into six planes and generate dynamic scenes with diffusion.",
+    "topics": [
+      "time",
+      "geometry"
+    ],
+    "repo": "3DTopia/DynamicCity",
     "status": "Code",
     "updated": "2026-12-28"
   }

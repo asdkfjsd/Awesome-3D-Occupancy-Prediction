@@ -37,13 +37,14 @@ Within each group, rows with RayIoU are sorted by RayIoU. Rows reporting only mI
 |---|---|---|---|---|---|---|---|
 | BEVFormer 4F · SparseOcc eval | ResNet-101 | 900×1600 | 39.2 | 32.4 | — | — | [Table 1](https://arxiv.org/pdf/2312.17118) |
 | Dr.Occ + COTR | ResNet-50 | 256×704 | 44.1 | — | — | — | [Table 1](https://arxiv.org/abs/2603.01007) |
-| StreamOcc · visible mask | ResNet-50 | 256×704 | 41.9 | — | — | — | [Table 1](https://arxiv.org/abs/2503.22087) |
+| StreamOcc (Moon) · visible mask | ResNet-50 | 256×704 | 41.9 | — | — | — | [Table 1](https://arxiv.org/abs/2503.22087) |
 
 ## Occ3D-nuScenes val · 17 classes · C · Train mask ?
 
 | Configuration | Backbone | Image H×W | mIoU | RayIoU | FPS | Hardware | Source |
 |---|---|---|---|---|---|---|---|
-| StreamOcc · no-mask table | ResNet-50 | 256×704 | — | 41.1 | — | — | [Table 3](https://arxiv.org/html/2503.22087) |
+| PaDO 8F 48ep · semantic | ResNet-50 | 256×704 | 37.1 | 43.3 | 8.3 | RTX 4090 | [Table 2](https://arxiv.org/html/2612.16394v1#Sx4.T2) |
+| StreamOcc (Moon) · no-mask table | ResNet-50 | 256×704 | — | 41.1 | — | — | [Table 3](https://arxiv.org/html/2503.22087) |
 | PreWorld + pretraining | Swin-B | 512×1408 | 34.69 | 38.7 | — | — | [Tables 1, 8](https://proceedings.iclr.cc/paper_files/paper/2025/file/9c979c7a7bcc6a791c3b492697f97e1e-Paper-Conference.pdf) |
 | FlowAD + SparseOcc | ResNet-50 | — | — | 38.4 | — | — | [Table 3](https://arxiv.org/pdf/2603.13399) |
 | PreWorld w/o pretraining | Swin-B | 512×1408 | 33.95 | 36.4 | — | — | [Tables 1, 8](https://proceedings.iclr.cc/paper_files/paper/2025/file/9c979c7a7bcc6a791c3b492697f97e1e-Paper-Conference.pdf) |
@@ -73,6 +74,12 @@ Within each group, rows with RayIoU are sorted by RayIoU. Rows reporting only mI
 | MAAFOcc-BSA | ResNet-50 | 256×704 | 55.31 | — | — | — | [Results](https://github.com/iRobotVision/MAAFOcc#experimental-results) |
 | Gau-Occ | ResNet-50 | — | 55.1 | — | — | — | [Table 2](https://arxiv.org/abs/2603.22852) |
 | MAAFOcc | ResNet-50 | 256×704 | 54.69 | — | — | — | [Results](https://github.com/iRobotVision/MAAFOcc#experimental-results) |
+
+## Occ3D-nuScenes val · 17 classes · C+R · Train mask Yes
+
+| Configuration | Backbone | Image H×W | mIoU | RayIoU | FPS | Hardware | Source |
+|---|---|---|---|---|---|---|---|
+| RCGOcc · multi-frame | ResNet-50 | 256×704 | 47.0 | — | — | — | [Table 8](https://arxiv.org/html/2612.21626v1#Sx4.T8) |
 
 ## Occ3D-nuScenes val · 15 classes · C · Train mask No GT
 

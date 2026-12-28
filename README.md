@@ -2,15 +2,17 @@
 
 A problem-oriented reading list for autonomous driving. Each method links to the paper. The problem column condenses its abstract, and the next column explains the proposed solution.
 
-**42 papers** · **30 entries with code** · **40 benchmark configurations**
+**64 papers** · **34 entries with code** · **42 benchmark configurations**
 
-[By research problem](Research_Problems.md) · [Leaderboard](Leaderboard.md) · [Surveys](#surveys) · [Datasets](#benchmarks-and-datasets) · [Contributing](CONTRIBUTING.md)
+[Conference tracker](Conferences.md) · [Candidates](Candidates.md) · [By research problem](Research_Problems.md) · [Leaderboard](Leaderboard.md) · [Surveys](#surveys) · [Datasets](#benchmarks-and-datasets) · [Contributing](CONTRIBUTING.md)
 
-[3D occupancy prediction](#3d-occupancy-prediction) · [Semantic scene completion](#semantic-scene-completion) · [4D perception and occupancy flow](#4d-perception-and-occupancy-flow) · [Occupancy forecasting and world models](#occupancy-forecasting-and-world-models) · [Related baselines](#related-baselines) · [Preprints and technical reports](#preprints-and-technical-reports)
+[3D occupancy prediction](#3d-occupancy-prediction) · [Semantic scene completion](#semantic-scene-completion) · [4D perception and occupancy flow](#4d-perception-and-occupancy-flow) · [Occupancy forecasting and world models](#occupancy-forecasting-and-world-models) · [Occupancy generation and simulation](#occupancy-generation-and-simulation) · [Indoor and embodied occupancy](#indoor-and-embodied-occupancy) · [Geometric LiDAR completion](#geometric-lidar-completion) · [Occupancy compression and downstream uses](#occupancy-compression-and-downstream-uses) · [Related baselines](#related-baselines) · [Preprints and technical reports](#preprints-and-technical-reports)
 
 ## Latest updates
 
-**2026-12-28** · 42 entries added or revised, including [Dr.Occ](https://arxiv.org/abs/2603.01007), [DrivePI](https://arxiv.org/abs/2512.12799), [Gau-Occ](https://arxiv.org/abs/2603.22852), [OccAny](https://arxiv.org/abs/2603.23502).
+[AAAI 2027 · 5 papers](Conferences.md#aaai-2027) · [ICLR 2027 · 13 papers](Conferences.md#iclr-2027)
+
+**2026-12-28** · 64 entries added or revised, including [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI), [BiOcc](https://openreview.net/forum?id=cZLSlieb3M), [Bridge Transformer](https://openreview.net/forum?id=EVGDt0sfcF), [EvoWorld](https://openreview.net/forum?id=4D9gkWAVWM).
 
 **Inputs** · C = camera, L = LiDAR, R = radar, Occ = occupancy history. Inputs refer to inference. LiDAR supervision alone does not imply fusion at inference.
 
@@ -18,7 +20,17 @@ A problem-oriented reading list for autonomous driving. Each method links to the
 
 ## 3D occupancy prediction
 
-[2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023)
+[2027](#2027) · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023)
+
+### 2027
+
+| Method | Publication | Input | Problem | Key idea | Representation | Code |
+|---|---|---|---|---|---|---|
+| [Bridge Transformer](https://openreview.net/forum?id=EVGDt0sfcF) | [ICLR 2027](https://openreview.net/forum?id=EVGDt0sfcF&noteId=KMFqPcZYqt) | Multi-agent | Single-view errors propagated by ego-centered fusion | Refine every agent with inter-agent and local attention before decoding the ego grid. | Semantic Gaussians | — |
+| [GaussianCollab](https://openreview.net/forum?id=XGEB8y8XOp) | [ICLR 2027](https://openreview.net/forum?id=XGEB8y8XOp&noteId=b3L27STGBj) | Multi-agent C | Communication cost of dense features across agents | Match Gaussian anchors and transmit selected compressed semantic queries. | Gaussian tokens | — |
+| [VGGT-Occ](https://openreview.net/forum?id=hVrDl0zGtP) | [ICLR 2027](https://openreview.net/forum?id=hVrDl0zGtP&noteId=IzDTtLfeWP) | C | Projection geometry lost during cross-camera aggregation | Guide deformable attention with camera geometry and refine coarse features through gated fusion. | Multiscale voxels | — |
+| [PaDO](https://arxiv.org/abs/2612.16394) | [AAAI 2027](https://arxiv.org/abs/2612.16394) | C | Mismatch between object and voxel supervision | Update detection and occupancy queries together and feed their shared context back to images. | Object + voxel queries | — |
+| [RCGOcc](https://arxiv.org/abs/2612.21626) | [AAAI 2027](https://arxiv.org/abs/2612.21626) | C+R | Uneven geometric detail and temporal misalignment | Split Gaussians by scale, compensate for motion and merge within each scale group. | Gaussians | — |
 
 ### 2026
 
@@ -30,8 +42,9 @@ A problem-oriented reading list for autonomous driving. Each method links to the
 | [QueryOcc](https://arxiv.org/abs/2511.17221) | CVPR 2026 | C | Spatial precision and scalability of 3D supervision | Sample independent space-time queries to learn continuous occupancy from sensor data. | 4D queries | [Code](https://github.com/zenseact/queryocc) [![Stars](https://img.shields.io/github/stars/zenseact/queryocc?style=flat&label=%E2%98%85)](https://github.com/zenseact/queryocc/stargazers) |
 | [ShelfOcc](https://arxiv.org/abs/2511.15396) | CVPR 2026 | C | Geometric inconsistencies and depth bleeding | Fuse image-derived geometry and semantics into 3D pseudo-labels for occupancy training. | Voxel labels | — |
 | [FDR-Occ](https://arxiv.org/abs/2607.03822) | ECCV 2026 | C | Locality bottleneck in camera-ray projection | Combine global factorized routing with local projections that preserve surface detail. | Global grid + planes | — |
-| [StreamOcc](https://arxiv.org/abs/2503.22087) | ECCV 2026 | C | Warping distortions and motion misalignment | Correct warped voxel features and inject instance features into moving regions. | Voxels + queries | [Code](https://github.com/moonseokha/StreamOcc) [![Stars](https://img.shields.io/github/stars/moonseokha/StreamOcc?style=flat&label=%E2%98%85)](https://github.com/moonseokha/StreamOcc/stargazers) |
-| [PG-Occ](https://arxiv.org/abs/2510.04759) | ICLR 2026 | C | Small objects in sparse open-vocabulary scenes | Densify Gaussians progressively and sample features according to their shape. | Gaussians | [Code](https://github.com/yanchi-3dv/PG-Occ) [![Stars](https://img.shields.io/github/stars/yanchi-3dv/PG-Occ?style=flat&label=%E2%98%85)](https://github.com/yanchi-3dv/PG-Occ/stargazers) |
+| [StreamOcc (Moon)](https://arxiv.org/abs/2503.22087) | [ECCV 2026](https://github.com/moonseokha/StreamOcc) | C | Warping distortions and motion misalignment | Correct warped voxel features and inject instance features into moving regions. | Voxels + queries | [Code](https://github.com/moonseokha/StreamOcc) [![Stars](https://img.shields.io/github/stars/moonseokha/StreamOcc?style=flat&label=%E2%98%85)](https://github.com/moonseokha/StreamOcc/stargazers) |
+| [PG-Occ](https://arxiv.org/abs/2510.04759) | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10007596) | C | Small objects in sparse open-vocabulary scenes | Densify Gaussians progressively and sample features according to their shape. | Gaussians | [Code](https://github.com/yanchi-3dv/PG-Occ) [![Stars](https://img.shields.io/github/stars/yanchi-3dv/PG-Occ?style=flat&label=%E2%98%85)](https://github.com/yanchi-3dv/PG-Occ/stargazers) |
+| [S2GO](https://iclr.cc/virtual/2026/poster/10006487) | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10006487) | C | Dense representations slow temporal updates | Stream compact queries between frames and decode them into semantic Gaussians. | Sparse Gaussians | — |
 | [DAOcc](https://arxiv.org/abs/2409.19972) | IEEE TCSVT 2026 | C+L | Limited supervision for fused features | Train with an auxiliary 3D detector and extend the BEV view range. | BEV | [Code](https://github.com/ZYang2077/DAOcc) [![Stars](https://img.shields.io/github/stars/ZYang2077/DAOcc?style=flat&label=%E2%98%85)](https://github.com/ZYang2077/DAOcc/stargazers) |
 | [MAAFOcc](https://doi.org/10.1016/j.knosys.2026.116032) | KBS 2026 | C+L | Symmetric fusion and weak feature alignment | Align channels across sensors and adapt the weight of each stream to the task. | BEV | [Project](https://github.com/iRobotVision/MAAFOcc) [![Stars](https://img.shields.io/github/stars/iRobotVision/MAAFOcc?style=flat&label=%E2%98%85)](https://github.com/iRobotVision/MAAFOcc/stargazers) |
 
@@ -84,14 +97,50 @@ A problem-oriented reading list for autonomous driving. Each method links to the
 | Method | Publication | Input | Problem | Key idea | Representation | Code |
 |---|---|---|---|---|---|---|
 | [DrivePI](https://arxiv.org/abs/2512.12799) | CVPR 2026 | C+L | Fine-grained 3D outputs from multimodal language models | Decode occupancy, flow and driving actions in parallel from spatial features. | BEV tokens | [Code](https://github.com/happinesslz/DrivePI) [![Stars](https://img.shields.io/github/stars/happinesslz/DrivePI?style=flat&label=%E2%98%85)](https://github.com/happinesslz/DrivePI/stargazers) |
-| [FlowAD](https://arxiv.org/abs/2603.13399) | ICLR 2026 | C | Missing ego-motion feedback in scene models | Use scene flow relative to the ego vehicle to model how motion changes observations. | Relative flow | [Related](https://github.com/AutoLab-SAI-SJTU/FlowAD) [![Stars](https://img.shields.io/github/stars/AutoLab-SAI-SJTU/FlowAD?style=flat&label=%E2%98%85)](https://github.com/AutoLab-SAI-SJTU/FlowAD/stargazers) |
+| [FlowAD](https://arxiv.org/abs/2603.13399) | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10007617) | C | Missing ego-motion feedback in scene models | Use scene flow relative to the ego vehicle to model how motion changes observations. | Relative flow | [Related](https://github.com/AutoLab-SAI-SJTU/FlowAD) [![Stars](https://img.shields.io/github/stars/AutoLab-SAI-SJTU/FlowAD?style=flat&label=%E2%98%85)](https://github.com/AutoLab-SAI-SJTU/FlowAD/stargazers) |
 
 ## Occupancy forecasting and world models
 
 | Method | Publication | Input | Problem | Key idea | Representation | Code |
 |---|---|---|---|---|---|---|
-| [PreWorld](https://proceedings.iclr.cc/paper_files/paper/2025/file/9c979c7a7bcc6a791c3b492697f97e1e-Paper-Conference.pdf) | ICLR 2025 | C | High annotation cost for outdoor 3D scenes | Pretrain a world model with rendered 2D signals before supervised 3D fine-tuning. | Voxel fields | [Code](https://github.com/getterupper/PreWorld) [![Stars](https://img.shields.io/github/stars/getterupper/PreWorld?style=flat&label=%E2%98%85)](https://github.com/getterupper/PreWorld/stargazers) |
+| [EvoWorld](https://openreview.net/forum?id=4D9gkWAVWM) | [ICLR 2027](https://openreview.net/forum?id=4D9gkWAVWM&noteId=k3EtKWHe2s) | C | Fixed-step forecasts limit temporal flexibility | Predict Gaussian shape, velocity and temporal support once for parallel queries at arbitrary times. | 4D Gaussians | — |
+| [InfraWorld](https://openreview.net/forum?id=cdEhL4sZlE) | [ICLR 2027](https://openreview.net/forum?id=cdEhL4sZlE&noteId=AqJ0fOd3rg) | Occ | Sparse local motion within a stable roadside scene | Track motion with persistent queries and update the global BEV state selectively. | BEV + motion queries | — |
+| [KIO-World](https://openreview.net/forum?id=JLbPhgsExJ) | [ICLR 2027](https://openreview.net/forum?id=JLbPhgsExJ&noteId=sExuieuUn1) | C | Misaligned historical sampling across forecast horizons | Share a kinematic state across time and refine anchor pose separately from point geometry. | Sparse anchors | — |
+| [CoWM-Forecast](https://arxiv.org/abs/2612.29959) | [AAAI 2027](https://arxiv.org/abs/2612.29959) | Multi-agent Occ | Occluded and out-of-range regions in ego-only forecasts | Transmit compact token indices and propagate pose-aligned evidence from neighboring vehicles. | BEV tokens | — |
+| [StreamOcc (Wu)](https://arxiv.org/abs/2612.05243) | [AAAI 2027](https://arxiv.org/abs/2612.05243) | C + ego state | Accumulated errors and fixed output timestamps | Fit a continuous Gaussian field over the forecast interval and query it at arbitrary times. | 4D Gaussians | [Code](https://github.com/jupwalker/StreamOcc) [![Stars](https://img.shields.io/github/stars/jupwalker/StreamOcc?style=flat&label=%E2%98%85)](https://github.com/jupwalker/StreamOcc/stargazers) |
+| [OccProphet](https://iclr.cc/virtual/2025/poster/27927) | [ICLR 2025](https://iclr.cc/virtual/2025/poster/27927) | C | Training and inference cost of occupancy forecasting | Aggregate historical features with an observer, predict future states and refine them. | 4D voxels | [Code](https://github.com/JLChen-C/OccProphet) [![Stars](https://img.shields.io/github/stars/JLChen-C/OccProphet?style=flat&label=%E2%98%85)](https://github.com/JLChen-C/OccProphet/stargazers) |
+| [PreWorld](https://proceedings.iclr.cc/paper_files/paper/2025/file/9c979c7a7bcc6a791c3b492697f97e1e-Paper-Conference.pdf) | [ICLR 2025](https://iclr.cc/virtual/2025/poster/28213) | C | High annotation cost for outdoor 3D scenes | Pretrain a world model with rendered 2D signals before supervised 3D fine-tuning. | Voxel fields | [Code](https://github.com/getterupper/PreWorld) [![Stars](https://img.shields.io/github/stars/getterupper/PreWorld?style=flat&label=%E2%98%85)](https://github.com/getterupper/PreWorld/stargazers) |
 | [OccWorld](https://arxiv.org/abs/2311.16038) | ECCV 2024 | Occ | Object boxes miss fine-grained scene evolution | Forecast occupancy tokens and ego motion with a temporal transformer. | Discrete tokens | [Code](https://github.com/wzzheng/OccWorld) [![Stars](https://img.shields.io/github/stars/wzzheng/OccWorld?style=flat&label=%E2%98%85)](https://github.com/wzzheng/OccWorld/stargazers) |
+
+## Occupancy generation and simulation
+
+| Method | Publication | Input | Problem | Key idea | Representation | Code |
+|---|---|---|---|---|---|---|
+| [OccSim](https://openreview.net/forum?id=3xacAhxAf0) | [ICLR 2027](https://openreview.net/forum?id=3xacAhxAf0&noteId=LPY3C4MHZI) | Initial frame + actions | Dependence on continuous driving logs and HD maps | Roll out static geometry with rigid transforms and populate it with reactive agents. | Occupancy grids | [Project](https://github.com/Orbis36/OccSim) [![Stars](https://img.shields.io/github/stars/Orbis36/OccSim?style=flat&label=%E2%98%85)](https://github.com/Orbis36/OccSim/stargazers) |
+| [DynamicCity](https://iclr.cc/virtual/2025/poster/29953) | [ICLR 2025](https://iclr.cc/virtual/2025/poster/29953) | Scene conditions | Single-frame generation misses urban dynamics | Encode occupancy sequences into six planes and generate dynamic scenes with diffusion. | HexPlane | [Code](https://github.com/3DTopia/DynamicCity) [![Stars](https://img.shields.io/github/stars/3DTopia/DynamicCity?style=flat&label=%E2%98%85)](https://github.com/3DTopia/DynamicCity/stargazers) |
+
+## Indoor and embodied occupancy
+
+| Method | Publication | Input | Problem | Key idea | Representation | Code |
+|---|---|---|---|---|---|---|
+| [Sim2Occ](https://openreview.net/forum?id=a7NQGF5DNR) | [ICLR 2027](https://openreview.net/forum?id=a7NQGF5DNR&noteId=QRRVNSKPrY) | Rendered views | Limited scale of supervised indoor data | Align rendered views with synthetic occupancy labels for pretraining and transfer. | Synthetic voxels | — |
+| [VEOcc++](https://openreview.net/forum?id=tHkXsjjuqN) | [ICLR 2027](https://openreview.net/forum?id=tHkXsjjuqN&noteId=z3CJsGaIeP) | Visual sequence | Online updates and offline refinement of the same map | Maintain reliable voxel features online and reuse cached observations for global refinement. | Sparse voxel map | — |
+| [ObsOcc](https://arxiv.org/abs/2612.18211) | [AAAI 2027](https://arxiv.org/abs/2612.18211) | Visual observations | Ambiguity between empty and unknown space | Model interactions along each ray and accumulate evidence in a streaming voxel map. | Gaussians + voxels | — |
+
+## Geometric LiDAR completion
+
+| Method | Publication | Input | Problem | Key idea | Representation | Code |
+|---|---|---|---|---|---|---|
+| [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI) | [ICLR 2027](https://openreview.net/forum?id=hDLLRkfOGI&noteId=hW9umLUY0M) | L | Sparse returns and hand-set visibility rules | Use the physical beam footprint to place points and select feature scales in one pass. | Point clouds | — |
+| [LiTE](https://openreview.net/forum?id=cJlLf6k9Vc) | [ICLR 2027](https://openreview.net/forum?id=cJlLf6k9Vc&noteId=RJGr0wTIh0) | L | Repeated backbone calls in diffusion completion | Simulate intermediate denoising states within one backbone pass. | Latent trajectories | [Code](https://github.com/Chandery/LiTE-LiDAR-Trajectory-Evolution) [![Stars](https://img.shields.io/github/stars/Chandery/LiTE-LiDAR-Trajectory-Evolution?style=flat&label=%E2%98%85)](https://github.com/Chandery/LiTE-LiDAR-Trajectory-Evolution/stargazers) |
+
+## Occupancy compression and downstream uses
+
+| Method | Publication | Input | Problem | Key idea | Representation | Code |
+|---|---|---|---|---|---|---|
+| [BiOcc](https://openreview.net/forum?id=cZLSlieb3M) | [ICLR 2027](https://openreview.net/forum?id=cZLSlieb3M&noteId=v2HYSj6cI8) | Occ | Bandwidth overhead of dense occupancy transmission | Use early semantic labels to code geometry and recovered geometry to code finer labels. | Geometry + labels | — |
+| [PhysDrive](https://openreview.net/forum?id=ogCWEINKKm) | [ICLR 2027](https://openreview.net/forum?id=ogCWEINKKm&noteId=qAAR7Xkvv8) | Vision + language | Weak supervision of intermediate driving features | Supervise internal geometry and dynamics with current and future occupancy during training. | 4D supervision | — |
+| [OccDriver](https://iclr.cc/virtual/2026/poster/10008686) | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10008686) | Scene + agent context | Behavioral uncertainty in trajectory planning | Predict occupancy flow for candidate trajectories and refine each plan using future interactions. | Occupancy flow | — |
 
 ## Related baselines
 

@@ -1,0 +1,37 @@
+name: OCC conference watch
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: occ-watch
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check catalogue and scan public sources
+        run: |
+          python3 scripts/generate_readme.py --check
+          python3 -u scripts/scan_candidates.py
+          git diff --check
+      - name: Publish candidate changes only
+        run: |
+          git add -- data/candidates.json Candidates.md
+          if git diff --cached --quiet; then
+            echo "No candidate changes." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --stat >> "$GITHUB_STEP_SUMMARY"
+          git commit -m "Refresh OCC paper candidates"
+          git push origin HEAD:main

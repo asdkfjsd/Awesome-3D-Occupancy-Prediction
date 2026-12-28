@@ -477,7 +477,7 @@
   },
   {
     "method": "streamocc",
-    "variant": "StreamOcc · no-mask table",
+    "variant": "StreamOcc (Moon) · no-mask table",
     "dataset": "Occ3D-nuScenes",
     "split": "val",
     "classes": 17,
@@ -528,7 +528,7 @@
   },
   {
     "method": "streamocc",
-    "variant": "StreamOcc · visible mask",
+    "variant": "StreamOcc (Moon) · visible mask",
     "dataset": "Occ3D-nuScenes",
     "split": "val",
     "classes": 17,
@@ -678,5 +678,39 @@
     "device": null,
     "source": "https://github.com/iRobotVision/MAAFOcc#experimental-results",
     "location": "Results"
+  },
+  {
+    "method": "pado",
+    "variant": "PaDO 8F 48ep · semantic",
+    "dataset": "Occ3D-nuScenes",
+    "split": "val",
+    "classes": 17,
+    "modality": "C",
+    "train_mask": "?",
+    "backbone": "ResNet-50",
+    "resolution": "256×704",
+    "miou": 37.1,
+    "rayiou": 43.3,
+    "fps": 8.3,
+    "device": "RTX 4090",
+    "source": "https://arxiv.org/html/2612.16394v1#Sx4.T2",
+    "location": "Table 2"
+  },
+  {
+    "method": "rcg",
+    "variant": "RCGOcc · multi-frame",
+    "dataset": "Occ3D-nuScenes",
+    "split": "val",
+    "classes": 17,
+    "modality": "C+R",
+    "train_mask": "Yes",
+    "backbone": "ResNet-50",
+    "resolution": "256×704",
+    "miou": 47.0,
+    "rayiou": null,
+    "fps": null,
+    "device": null,
+    "source": "https://arxiv.org/html/2612.21626v1#Sx4.T8",
+    "location": "Table 8"
   }
 ]

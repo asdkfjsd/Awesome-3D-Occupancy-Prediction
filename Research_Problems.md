@@ -4,7 +4,7 @@
 
 A paper can appear under multiple topics. Each row links directly to the paper.
 
-[Depth ambiguity and image lifting](#depth-ambiguity-and-image-lifting) · [Depth bleeding](#depth-bleeding) · [Occlusion and invisible regions](#occlusion-and-invisible-regions) · [Class imbalance](#class-imbalance) · [Cross-modal alignment and fusion](#cross-modal-alignment-and-fusion) · [Spatial detail and geometry](#spatial-detail-and-geometry) · [Memory and computational efficiency](#memory-and-computational-efficiency) · [Temporal modeling and forecasting](#temporal-modeling-and-forecasting) · [Annotation cost and supervision](#annotation-cost-and-supervision) · [Open-vocabulary perception](#open-vocabulary-perception) · [Instance boundaries and panoptic occupancy](#instance-boundaries-and-panoptic-occupancy) · [Generalization and robustness](#generalization-and-robustness)
+[Depth ambiguity and image lifting](#depth-ambiguity-and-image-lifting) · [Depth bleeding](#depth-bleeding) · [Occlusion and invisible regions](#occlusion-and-invisible-regions) · [Class imbalance](#class-imbalance) · [Cross-modal alignment and fusion](#cross-modal-alignment-and-fusion) · [Spatial detail and geometry](#spatial-detail-and-geometry) · [Memory and computational efficiency](#memory-and-computational-efficiency) · [Temporal modeling and forecasting](#temporal-modeling-and-forecasting) · [Annotation cost and supervision](#annotation-cost-and-supervision) · [Open-vocabulary perception](#open-vocabulary-perception) · [Instance boundaries and panoptic occupancy](#instance-boundaries-and-panoptic-occupancy) · [Generalization and robustness](#generalization-and-robustness) · [Cooperative perception and communication](#cooperative-perception-and-communication)
 
 ## Depth ambiguity and image lifting
 
@@ -30,6 +30,9 @@ A paper can appear under multiple topics. Each row links directly to the paper.
 
 | Paper | Publication | Problem | Approach |
 |---|---|---|---|
+| [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI) | ICLR 2027 | Sparse returns and hand-set visibility rules | Use the physical beam footprint to place points and select feature scales in one pass. |
+| [CoWM-Forecast](https://arxiv.org/abs/2612.29959) | AAAI 2027 | Occluded and out-of-range regions in ego-only forecasts | Transmit compact token indices and propagate pose-aligned evidence from neighboring vehicles. |
+| [ObsOcc](https://arxiv.org/abs/2612.18211) | AAAI 2027 | Ambiguity between empty and unknown space | Model interactions along each ray and accumulate evidence in a streaming voxel map. |
 | [STCOcc](https://openaccess.thecvf.com/content/CVPR2025/papers/Liao_STCOcc_Sparse_Spatial-Temporal_Cascade_Renovation_for_3D_Occupancy_and_Scene_CVPR_2025_paper.pdf) | CVPR 2025 | Loss of local detail in implicit spatial and temporal modeling | Refine occupied regions in stages with sparse occlusion-aware attention. |
 | [ALOcc](https://arxiv.org/abs/2411.07725) | ICCV 2025 | Reliance on depth priors during lifting | Denoise depth during lifting and align 2D and 3D semantic prototypes. |
 | [RIOcc](https://openaccess.thecvf.com/content/ICCV2025/papers/Fan_RIOcc_Efficient_Cross-Modal_Fusion_Transformer_with_Collaborative_Feature_Refinement_for_ICCV_2025_paper.pdf) | ICCV 2025 | Occluded targets and distant information | Refine each sensor stream and fuse multiscale BEV features with attention. |
@@ -47,6 +50,7 @@ A paper can appear under multiple topics. Each row links directly to the paper.
 
 | Paper | Publication | Problem | Approach |
 |---|---|---|---|
+| [RCGOcc](https://arxiv.org/abs/2612.21626) | AAAI 2027 | Uneven geometric detail and temporal misalignment | Split Gaussians by scale, compensate for motion and merge within each scale group. |
 | [Gau-Occ](https://arxiv.org/abs/2603.22852) | CVPR 2026 | Cost of dense voxel or BEV tensors | Complete LiDAR geometry, seed Gaussians and sample image features at their anchors. |
 | [DAOcc](https://arxiv.org/abs/2409.19972) | IEEE TCSVT 2026 | Limited supervision for fused features | Train with an auxiliary 3D detector and extend the BEV view range. |
 | [MAAFOcc](https://doi.org/10.1016/j.knosys.2026.116032) | KBS 2026 | Symmetric fusion and weak feature alignment | Align channels across sensors and adapt the weight of each stream to the task. |
@@ -61,18 +65,28 @@ A paper can appear under multiple topics. Each row links directly to the paper.
 
 | Paper | Publication | Problem | Approach |
 |---|---|---|---|
+| [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI) | ICLR 2027 | Sparse returns and hand-set visibility rules | Use the physical beam footprint to place points and select feature scales in one pass. |
+| [Bridge Transformer](https://openreview.net/forum?id=EVGDt0sfcF) | ICLR 2027 | Single-view errors propagated by ego-centered fusion | Refine every agent with inter-agent and local attention before decoding the ego grid. |
+| [KIO-World](https://openreview.net/forum?id=JLbPhgsExJ) | ICLR 2027 | Misaligned historical sampling across forecast horizons | Share a kinematic state across time and refine anchor pose separately from point geometry. |
+| [LiTE](https://openreview.net/forum?id=cJlLf6k9Vc) | ICLR 2027 | Repeated backbone calls in diffusion completion | Simulate intermediate denoising states within one backbone pass. |
+| [VEOcc++](https://openreview.net/forum?id=tHkXsjjuqN) | ICLR 2027 | Online updates and offline refinement of the same map | Maintain reliable voxel features online and reuse cached observations for global refinement. |
+| [VGGT-Occ](https://openreview.net/forum?id=hVrDl0zGtP) | ICLR 2027 | Projection geometry lost during cross-camera aggregation | Guide deformable attention with camera geometry and refine coarse features through gated fusion. |
+| [ObsOcc](https://arxiv.org/abs/2612.18211) | AAAI 2027 | Ambiguity between empty and unknown space | Model interactions along each ray and accumulate evidence in a streaming voxel map. |
+| [PaDO](https://arxiv.org/abs/2612.16394) | AAAI 2027 | Mismatch between object and voxel supervision | Update detection and occupancy queries together and feed their shared context back to images. |
+| [RCGOcc](https://arxiv.org/abs/2612.21626) | AAAI 2027 | Uneven geometric detail and temporal misalignment | Split Gaussians by scale, compensate for motion and merge within each scale group. |
 | [DrivePI](https://arxiv.org/abs/2512.12799) | CVPR 2026 | Fine-grained 3D outputs from multimodal language models | Decode occupancy, flow and driving actions in parallel from spatial features. |
 | [Gau-Occ](https://arxiv.org/abs/2603.22852) | CVPR 2026 | Cost of dense voxel or BEV tensors | Complete LiDAR geometry, seed Gaussians and sample image features at their anchors. |
 | [OccAny](https://arxiv.org/abs/2603.23502) | CVPR 2026 | Uncalibrated scenes outside the training domain | Combine segmentation cues with geometry rendered from novel views. |
 | [QueryOcc](https://arxiv.org/abs/2511.17221) | CVPR 2026 | Spatial precision and scalability of 3D supervision | Sample independent space-time queries to learn continuous occupancy from sensor data. |
 | [FDR-Occ](https://arxiv.org/abs/2607.03822) | ECCV 2026 | Locality bottleneck in camera-ray projection | Combine global factorized routing with local projections that preserve surface detail. |
-| [StreamOcc](https://arxiv.org/abs/2503.22087) | ECCV 2026 | Warping distortions and motion misalignment | Correct warped voxel features and inject instance features into moving regions. |
+| [StreamOcc (Moon)](https://arxiv.org/abs/2503.22087) | ECCV 2026 | Warping distortions and motion misalignment | Correct warped voxel features and inject instance features into moving regions. |
 | [PG-Occ](https://arxiv.org/abs/2510.04759) | ICLR 2026 | Small objects in sparse open-vocabulary scenes | Densify Gaussians progressively and sample features according to their shape. |
 | [GaussianFormer-2](https://arxiv.org/abs/2412.04384) | CVPR 2025 | Gaussians spent on empty regions | Combine local occupancy probabilities and model semantics separately. |
 | [STCOcc](https://openaccess.thecvf.com/content/CVPR2025/papers/Liao_STCOcc_Sparse_Spatial-Temporal_Cascade_Renovation_for_3D_Occupancy_and_Scene_CVPR_2025_paper.pdf) | CVPR 2025 | Loss of local detail in implicit spatial and temporal modeling | Refine occupied regions in stages with sparse occlusion-aware attention. |
 | [CausalOcc](https://arxiv.org/abs/2509.08388) | ICCV 2025 | Cascading errors in modular pipelines | Use a causal loss to control how voxel gradients reach image features. |
 | [QuadricFormer](https://arxiv.org/abs/2506.10977) | NeurIPS 2025 | Ellipsoidal shape prior limits object geometry | Learn superquadric shapes to represent objects with fewer primitives. |
 | [VoxDet](https://arxiv.org/abs/2506.04623) | NeurIPS 2025 | Incomplete instances and ambiguous boundaries | Derive instance offsets from voxel labels and predict them alongside semantics. |
+| [DynamicCity](https://iclr.cc/virtual/2025/poster/29953) | ICLR 2025 | Single-frame generation misses urban dynamics | Encode occupancy sequences into six planes and generate dynamic scenes with diffusion. |
 | [COTR](https://arxiv.org/abs/2312.01919) | CVPR 2024 | Geometry lost in compressed views | Encode a compact 3D volume and decode grouped semantic masks. |
 | [GaussianFormer](https://arxiv.org/abs/2405.17429) | ECCV 2024 | Dense grids ignore sparsity and object scale | Refine semantic Gaussians from images and splat them into occupancy grids. |
 | [OccWorld](https://arxiv.org/abs/2311.16038) | ECCV 2024 | Object boxes miss fine-grained scene evolution | Forecast occupancy tokens and ego motion with a temporal transformer. |
@@ -87,13 +101,21 @@ A paper can appear under multiple topics. Each row links directly to the paper.
 
 | Paper | Publication | Problem | Approach |
 |---|---|---|---|
+| [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI) | ICLR 2027 | Sparse returns and hand-set visibility rules | Use the physical beam footprint to place points and select feature scales in one pass. |
+| [BiOcc](https://openreview.net/forum?id=cZLSlieb3M) | ICLR 2027 | Bandwidth overhead of dense occupancy transmission | Use early semantic labels to code geometry and recovered geometry to code finer labels. |
+| [EvoWorld](https://openreview.net/forum?id=4D9gkWAVWM) | ICLR 2027 | Fixed-step forecasts limit temporal flexibility | Predict Gaussian shape, velocity and temporal support once for parallel queries at arbitrary times. |
+| [GaussianCollab](https://openreview.net/forum?id=XGEB8y8XOp) | ICLR 2027 | Communication cost of dense features across agents | Match Gaussian anchors and transmit selected compressed semantic queries. |
+| [LiTE](https://openreview.net/forum?id=cJlLf6k9Vc) | ICLR 2027 | Repeated backbone calls in diffusion completion | Simulate intermediate denoising states within one backbone pass. |
+| [StreamOcc (Wu)](https://arxiv.org/abs/2612.05243) | AAAI 2027 | Accumulated errors and fixed output timestamps | Fit a continuous Gaussian field over the forecast interval and query it at arbitrary times. |
 | [Gau-Occ](https://arxiv.org/abs/2603.22852) | CVPR 2026 | Cost of dense voxel or BEV tensors | Complete LiDAR geometry, seed Gaussians and sample image features at their anchors. |
 | [FDR-Occ](https://arxiv.org/abs/2607.03822) | ECCV 2026 | Locality bottleneck in camera-ray projection | Combine global factorized routing with local projections that preserve surface detail. |
 | [PG-Occ](https://arxiv.org/abs/2510.04759) | ICLR 2026 | Small objects in sparse open-vocabulary scenes | Densify Gaussians progressively and sample features according to their shape. |
+| [S2GO](https://iclr.cc/virtual/2026/poster/10006487) | ICLR 2026 | Dense representations slow temporal updates | Stream compact queries between frames and decode them into semantic Gaussians. |
 | [DAOcc](https://arxiv.org/abs/2409.19972) | IEEE TCSVT 2026 | Limited supervision for fused features | Train with an auxiliary 3D detector and extend the BEV view range. |
 | [GaussianFormer-2](https://arxiv.org/abs/2412.04384) | CVPR 2025 | Gaussians spent on empty regions | Combine local occupancy probabilities and model semantics separately. |
 | [RIOcc](https://openaccess.thecvf.com/content/ICCV2025/papers/Fan_RIOcc_Efficient_Cross-Modal_Fusion_Transformer_with_Collaborative_Feature_Refinement_for_ICCV_2025_paper.pdf) | ICCV 2025 | Occluded targets and distant information | Refine each sensor stream and fuse multiscale BEV features with attention. |
 | [QuadricFormer](https://arxiv.org/abs/2506.10977) | NeurIPS 2025 | Ellipsoidal shape prior limits object geometry | Learn superquadric shapes to represent objects with fewer primitives. |
+| [OccProphet](https://iclr.cc/virtual/2025/poster/27927) | ICLR 2025 | Training and inference cost of occupancy forecasting | Aggregate historical features with an observer, predict future states and refine them. |
 | [COTR](https://arxiv.org/abs/2312.01919) | CVPR 2024 | Geometry lost in compressed views | Encode a compact 3D volume and decode grouped semantic masks. |
 | [GaussianFormer](https://arxiv.org/abs/2405.17429) | ECCV 2024 | Dense grids ignore sparsity and object scale | Refine semantic Gaussians from images and splat them into occupancy grids. |
 | [SparseOcc (Liu)](https://arxiv.org/abs/2312.17118) | ECCV 2024 | Cost of dense volumes and depth-axis penalties | Decode sparse voxels with mask-guided sampling and evaluate surfaces with RayIoU. |
@@ -109,12 +131,27 @@ A paper can appear under multiple topics. Each row links directly to the paper.
 
 | Paper | Publication | Problem | Approach |
 |---|---|---|---|
+| [EvoWorld](https://openreview.net/forum?id=4D9gkWAVWM) | ICLR 2027 | Fixed-step forecasts limit temporal flexibility | Predict Gaussian shape, velocity and temporal support once for parallel queries at arbitrary times. |
+| [InfraWorld](https://openreview.net/forum?id=cdEhL4sZlE) | ICLR 2027 | Sparse local motion within a stable roadside scene | Track motion with persistent queries and update the global BEV state selectively. |
+| [KIO-World](https://openreview.net/forum?id=JLbPhgsExJ) | ICLR 2027 | Misaligned historical sampling across forecast horizons | Share a kinematic state across time and refine anchor pose separately from point geometry. |
+| [OccSim](https://openreview.net/forum?id=3xacAhxAf0) | ICLR 2027 | Dependence on continuous driving logs and HD maps | Roll out static geometry with rigid transforms and populate it with reactive agents. |
+| [PhysDrive](https://openreview.net/forum?id=ogCWEINKKm) | ICLR 2027 | Weak supervision of intermediate driving features | Supervise internal geometry and dynamics with current and future occupancy during training. |
+| [VEOcc++](https://openreview.net/forum?id=tHkXsjjuqN) | ICLR 2027 | Online updates and offline refinement of the same map | Maintain reliable voxel features online and reuse cached observations for global refinement. |
+| [VGGT-Occ](https://openreview.net/forum?id=hVrDl0zGtP) | ICLR 2027 | Projection geometry lost during cross-camera aggregation | Guide deformable attention with camera geometry and refine coarse features through gated fusion. |
+| [CoWM-Forecast](https://arxiv.org/abs/2612.29959) | AAAI 2027 | Occluded and out-of-range regions in ego-only forecasts | Transmit compact token indices and propagate pose-aligned evidence from neighboring vehicles. |
+| [ObsOcc](https://arxiv.org/abs/2612.18211) | AAAI 2027 | Ambiguity between empty and unknown space | Model interactions along each ray and accumulate evidence in a streaming voxel map. |
+| [RCGOcc](https://arxiv.org/abs/2612.21626) | AAAI 2027 | Uneven geometric detail and temporal misalignment | Split Gaussians by scale, compensate for motion and merge within each scale group. |
+| [StreamOcc (Wu)](https://arxiv.org/abs/2612.05243) | AAAI 2027 | Accumulated errors and fixed output timestamps | Fit a continuous Gaussian field over the forecast interval and query it at arbitrary times. |
 | [DrivePI](https://arxiv.org/abs/2512.12799) | CVPR 2026 | Fine-grained 3D outputs from multimodal language models | Decode occupancy, flow and driving actions in parallel from spatial features. |
-| [StreamOcc](https://arxiv.org/abs/2503.22087) | ECCV 2026 | Warping distortions and motion misalignment | Correct warped voxel features and inject instance features into moving regions. |
+| [StreamOcc (Moon)](https://arxiv.org/abs/2503.22087) | ECCV 2026 | Warping distortions and motion misalignment | Correct warped voxel features and inject instance features into moving regions. |
 | [FlowAD](https://arxiv.org/abs/2603.13399) | ICLR 2026 | Missing ego-motion feedback in scene models | Use scene flow relative to the ego vehicle to model how motion changes observations. |
+| [OccDriver](https://iclr.cc/virtual/2026/poster/10008686) | ICLR 2026 | Behavioral uncertainty in trajectory planning | Predict occupancy flow for candidate trajectories and refine each plan using future interactions. |
+| [S2GO](https://iclr.cc/virtual/2026/poster/10006487) | ICLR 2026 | Dense representations slow temporal updates | Stream compact queries between frames and decode them into semantic Gaussians. |
 | [EvoGauss](https://arxiv.org/abs/2612.00716) | arXiv 2026 | Structural drift in future scenes | Evolve semantic Gaussians with local rigidity constraints while predicting ego motion. |
 | [STCOcc](https://openaccess.thecvf.com/content/CVPR2025/papers/Liao_STCOcc_Sparse_Spatial-Temporal_Cascade_Renovation_for_3D_Occupancy_and_Scene_CVPR_2025_paper.pdf) | CVPR 2025 | Loss of local detail in implicit spatial and temporal modeling | Refine occupied regions in stages with sparse occlusion-aware attention. |
 | [ALOcc](https://arxiv.org/abs/2411.07725) | ICCV 2025 | Reliance on depth priors during lifting | Denoise depth during lifting and align 2D and 3D semantic prototypes. |
+| [DynamicCity](https://iclr.cc/virtual/2025/poster/29953) | ICLR 2025 | Single-frame generation misses urban dynamics | Encode occupancy sequences into six planes and generate dynamic scenes with diffusion. |
+| [OccProphet](https://iclr.cc/virtual/2025/poster/27927) | ICLR 2025 | Training and inference cost of occupancy forecasting | Aggregate historical features with an observer, predict future states and refine them. |
 | [PreWorld](https://proceedings.iclr.cc/paper_files/paper/2025/file/9c979c7a7bcc6a791c3b492697f97e1e-Paper-Conference.pdf) | ICLR 2025 | High annotation cost for outdoor 3D scenes | Pretrain a world model with rendered 2D signals before supervised 3D fine-tuning. |
 | [PanoOcc](https://arxiv.org/abs/2306.10013) | CVPR 2024 | Fragmented perception of objects and background | Unify semantic and instance prediction with coarse-to-fine voxel queries. |
 | [OccWorld](https://arxiv.org/abs/2311.16038) | ECCV 2024 | Object boxes miss fine-grained scene evolution | Forecast occupancy tokens and ego motion with a temporal transformer. |
@@ -125,6 +162,9 @@ A paper can appear under multiple topics. Each row links directly to the paper.
 
 | Paper | Publication | Problem | Approach |
 |---|---|---|---|
+| [OccSim](https://openreview.net/forum?id=3xacAhxAf0) | ICLR 2027 | Dependence on continuous driving logs and HD maps | Roll out static geometry with rigid transforms and populate it with reactive agents. |
+| [PhysDrive](https://openreview.net/forum?id=ogCWEINKKm) | ICLR 2027 | Weak supervision of intermediate driving features | Supervise internal geometry and dynamics with current and future occupancy during training. |
+| [Sim2Occ](https://openreview.net/forum?id=a7NQGF5DNR) | ICLR 2027 | Limited scale of supervised indoor data | Align rendered views with synthetic occupancy labels for pretraining and transfer. |
 | [QueryOcc](https://arxiv.org/abs/2511.17221) | CVPR 2026 | Spatial precision and scalability of 3D supervision | Sample independent space-time queries to learn continuous occupancy from sensor data. |
 | [ShelfOcc](https://arxiv.org/abs/2511.15396) | CVPR 2026 | Geometric inconsistencies and depth bleeding | Fuse image-derived geometry and semantics into 3D pseudo-labels for occupancy training. |
 | [DAOcc](https://arxiv.org/abs/2409.19972) | IEEE TCSVT 2026 | Limited supervision for fused features | Train with an auxiliary 3D detector and extend the BEV view range. |
@@ -144,6 +184,9 @@ A paper can appear under multiple topics. Each row links directly to the paper.
 
 | Paper | Publication | Problem | Approach |
 |---|---|---|---|
+| [InfraWorld](https://openreview.net/forum?id=cdEhL4sZlE) | ICLR 2027 | Sparse local motion within a stable roadside scene | Track motion with persistent queries and update the global BEV state selectively. |
+| [PaDO](https://arxiv.org/abs/2612.16394) | AAAI 2027 | Mismatch between object and voxel supervision | Update detection and occupancy queries together and feed their shared context back to images. |
+| [OccDriver](https://iclr.cc/virtual/2026/poster/10008686) | ICLR 2026 | Behavioral uncertainty in trajectory planning | Predict occupancy flow for candidate trajectories and refine each plan using future interactions. |
 | [VoxDet](https://arxiv.org/abs/2506.04623) | NeurIPS 2025 | Incomplete instances and ambiguous boundaries | Derive instance offsets from voxel labels and predict them alongside semantics. |
 | [PanoOcc](https://arxiv.org/abs/2306.10013) | CVPR 2024 | Fragmented perception of objects and background | Unify semantic and instance prediction with coarse-to-fine voxel queries. |
 | [SparseOcc (Liu)](https://arxiv.org/abs/2312.17118) | ECCV 2024 | Cost of dense volumes and depth-axis penalties | Decode sparse voxels with mask-guided sampling and evaluate surfaces with RayIoU. |
@@ -152,5 +195,15 @@ A paper can appear under multiple topics. Each row links directly to the paper.
 
 | Paper | Publication | Problem | Approach |
 |---|---|---|---|
+| [Sim2Occ](https://openreview.net/forum?id=a7NQGF5DNR) | ICLR 2027 | Limited scale of supervised indoor data | Align rendered views with synthetic occupancy labels for pretraining and transfer. |
 | [OccAny](https://arxiv.org/abs/2603.23502) | CVPR 2026 | Uncalibrated scenes outside the training domain | Combine segmentation cues with geometry rendered from novel views. |
 | [OccFusion (Ming)](https://arxiv.org/abs/2403.01644) | IEEE T-IV 2025 | Sensitivity to lighting and weather | Fuse camera features with LiDAR and surround radar for robust perception. |
+
+## Cooperative perception and communication
+
+| Paper | Publication | Problem | Approach |
+|---|---|---|---|
+| [BiOcc](https://openreview.net/forum?id=cZLSlieb3M) | ICLR 2027 | Bandwidth overhead of dense occupancy transmission | Use early semantic labels to code geometry and recovered geometry to code finer labels. |
+| [Bridge Transformer](https://openreview.net/forum?id=EVGDt0sfcF) | ICLR 2027 | Single-view errors propagated by ego-centered fusion | Refine every agent with inter-agent and local attention before decoding the ego grid. |
+| [GaussianCollab](https://openreview.net/forum?id=XGEB8y8XOp) | ICLR 2027 | Communication cost of dense features across agents | Match Gaussian anchors and transmit selected compressed semantic queries. |
+| [CoWM-Forecast](https://arxiv.org/abs/2612.29959) | AAAI 2027 | Occluded and out-of-range regions in ego-only forecasts | Transmit compact token indices and propagate pose-aligned evidence from neighboring vehicles. |
