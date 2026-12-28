@@ -1,70 +1,5 @@
 [
   [
-    "AAAI 2025 · DOI",
-    "Achieving Speed-Accuracy Balance in Vision-based 3D Occupancy Prediction via Geometric-Semantic Disentanglement",
-    "https://doi.org/10.1609/aaai.v39i3.32358"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "Driving in the Occupancy World: Vision-Centric 4D Occupancy Forecasting and Planning via World Models for Autonomous Driving",
-    "https://doi.org/10.1609/aaai.v39i9.33010"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "Enhancing Generalizability via Utilization of Unlabeled Data for Occupancy Perception",
-    "https://doi.org/10.1609/aaai.v39i5.32518"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "Exploiting Continuous Motion Clues for Vision-Based Occupancy Prediction",
-    "https://doi.org/10.1609/aaai.v39i8.32958"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "LOMA: Language-assisted Semantic Occupancy Network via Triplane Mamba",
-    "https://doi.org/10.1609/aaai.v39i3.32264"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "M3Net: Multimodal Multi-task Learning for 3D Detection, Segmentation, and Occupancy Prediction in Autonomous Driving",
-    "https://doi.org/10.1609/aaai.v39i2.32227"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "Memory-Augmented Re-Completion for 3D Semantic Scene Completion",
-    "https://doi.org/10.1609/aaai.v39i7.32801"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "Multi-View Pedestrian Occupancy Prediction with a Novel Synthetic Dataset",
-    "https://doi.org/10.1609/aaai.v39i2.32172"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "ProtoOcc: Accurate, Efficient 3D Occupancy Prediction Using Dual Branch Encoder-Prototype Query Decoder",
-    "https://doi.org/10.1609/aaai.v39i4.32450"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "Semi-supervised 3D Semantic Scene Completion with 2D Vision Foundation Model Guidance",
-    "https://doi.org/10.1609/aaai.v39i6.32698"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "Skip Mamba Diffusion for Monocular 3D Semantic Scene Completion",
-    "https://doi.org/10.1609/aaai.v39i5.32547"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "ViPOcc: Leveraging Visual Priors from Vision Foundation Models for Single-View 3D Occupancy Prediction",
-    "https://doi.org/10.1609/aaai.v39i3.32308"
-  ],
-  [
-    "AAAI 2025 · DOI",
-    "VLScene: Vision-Language Guidance Distillation for Camera-Based 3D Semantic Scene Completion",
-    "https://doi.org/10.1609/aaai.v39i8.32841"
-  ],
-  [
     "AAAI 2026 · DOI",
     "Diffusion Distillation with Direct Preference Optimization for Efficient 3D LiDAR Scene Completion",
     "https://doi.org/10.1609/aaai.v40i15.38307"
@@ -133,46 +68,6 @@
     "AAAI 2026 · DOI",
     "Vision-Only Gaussian Splatting for Collaborative Semantic Occupancy Prediction",
     "https://doi.org/10.1609/aaai.v40i4.37269"
-  ],
-  [
-    "CVPR 2025 · DOI",
-    "DIO: Decomposable Implicit 4D Occupancy-Flow World Model",
-    "https://doi.org/10.1109/cvpr52734.2025.02557"
-  ],
-  [
-    "CVPR 2025 · DOI",
-    "GaussianWorld: Gaussian World Model for Streaming 3D Occupancy Prediction",
-    "https://doi.org/10.1109/cvpr52734.2025.00635"
-  ],
-  [
-    "CVPR 2025 · DOI",
-    "OccMamba: Semantic Occupancy Prediction with State Space Models",
-    "https://doi.org/10.1109/cvpr52734.2025.01116"
-  ],
-  [
-    "CVPR 2025 · DOI",
-    "SGFormer: Satellite-Ground Fusion for 3D Semantic Scene Completion",
-    "https://doi.org/10.1109/cvpr52734.2025.01114"
-  ],
-  [
-    "CVPR 2025 · DOI",
-    "SOAP: Vision-Centric 3D Semantic Scene Completion with Scene-Adaptive Decoder and Occluded Region-Aware View Projection",
-    "https://doi.org/10.1109/cvpr52734.2025.01598"
-  ],
-  [
-    "CVPR 2025 · DOI",
-    "Spatiotemporal Decoupling for Efficient Vision-Based Occupancy Forecasting",
-    "https://doi.org/10.1109/cvpr52734.2025.02081"
-  ],
-  [
-    "CVPR 2025 · DOI",
-    "Three Cars Approaching within 100m! Enhancing Distant Geometry by Tri-Axis Voxel Scanning for Camera-based Semantic Scene Completion",
-    "https://doi.org/10.1109/cvpr52734.2025.01115"
-  ],
-  [
-    "CVPR 2025 · DOI",
-    "UniScene: Unified Occupancy-centric Driving Scene Generation",
-    "https://doi.org/10.1109/cvpr52734.2025.01118"
   ],
   [
     "CVPR 2026 · DOI",
@@ -295,6 +190,171 @@
     "https://eccv.ecva.net/virtual/2026/poster/4091"
   ],
   [
+    "ICRA 2026 · DOI",
+    "Collaborative Learning of Local 3D Occupancy Prediction and Versatile Global Occupancy Mapping",
+    "https://doi.org/10.1109/icra57385.2026.11696196"
+  ],
+  [
+    "ICRA 2026 · DOI",
+    "ForecastOcc: Vision-based Semantic Occupancy Forecasting",
+    "https://doi.org/10.1109/icra57385.2026.11696893"
+  ],
+  [
+    "ICRA 2026 · DOI",
+    "HiMAP: History-aware Map-occupancy Prediction with Fallback",
+    "https://doi.org/10.1109/icra57385.2026.11696706"
+  ],
+  [
+    "ICRA 2026 · DOI",
+    "MemOcc: Hierarchical Memory for Indoor Continuous Occupancy Mapping",
+    "https://doi.org/10.1109/icra57385.2026.11696303"
+  ],
+  [
+    "ICRA 2026 · DOI",
+    "Vision-Based Panoptic Occupancy Prediction in Urban Environments",
+    "https://doi.org/10.1109/icra57385.2026.11697337"
+  ],
+  [
+    "IROS 2026 · DOI",
+    "Streaming Gaussian Encoding for 4D Panoptic Occupancy Tracking",
+    "https://doi.org/10.1109/iros61738.2026.11777244"
+  ],
+  [
+    "NeurIPS 2026",
+    "AdaOcc: Adaptive 3D Occupancy Prediction for Embodied Tasks",
+    "https://neurips.cc/virtual/2026/poster/152734"
+  ],
+  [
+    "NeurIPS 2026",
+    "Aligned Delta-Triplane Transformers as Occupancy World Models",
+    "https://neurips.cc/virtual/2026/poster/152382"
+  ],
+  [
+    "NeurIPS 2026",
+    "Fast-Slow Evolutionary Occupancy Prediction via Controlled Dynamics",
+    "https://neurips.cc/virtual/2026/poster/156095"
+  ],
+  [
+    "NeurIPS 2026",
+    "FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching",
+    "https://neurips.cc/virtual/2026/poster/149840"
+  ],
+  [
+    "NeurIPS 2026",
+    "OccStress: Stress-Testing the 4D Occupancy Forecasting Chain",
+    "https://neurips.cc/virtual/2026/poster/139118"
+  ],
+  [
+    "NeurIPS 2026",
+    "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
+    "https://neurips.cc/virtual/2026/poster/149531"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "Achieving Speed-Accuracy Balance in Vision-based 3D Occupancy Prediction via Geometric-Semantic Disentanglement",
+    "https://doi.org/10.1609/aaai.v39i3.32358"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "Driving in the Occupancy World: Vision-Centric 4D Occupancy Forecasting and Planning via World Models for Autonomous Driving",
+    "https://doi.org/10.1609/aaai.v39i9.33010"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "Enhancing Generalizability via Utilization of Unlabeled Data for Occupancy Perception",
+    "https://doi.org/10.1609/aaai.v39i5.32518"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "Exploiting Continuous Motion Clues for Vision-Based Occupancy Prediction",
+    "https://doi.org/10.1609/aaai.v39i8.32958"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "LOMA: Language-assisted Semantic Occupancy Network via Triplane Mamba",
+    "https://doi.org/10.1609/aaai.v39i3.32264"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "M3Net: Multimodal Multi-task Learning for 3D Detection, Segmentation, and Occupancy Prediction in Autonomous Driving",
+    "https://doi.org/10.1609/aaai.v39i2.32227"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "Memory-Augmented Re-Completion for 3D Semantic Scene Completion",
+    "https://doi.org/10.1609/aaai.v39i7.32801"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "Multi-View Pedestrian Occupancy Prediction with a Novel Synthetic Dataset",
+    "https://doi.org/10.1609/aaai.v39i2.32172"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "ProtoOcc: Accurate, Efficient 3D Occupancy Prediction Using Dual Branch Encoder-Prototype Query Decoder",
+    "https://doi.org/10.1609/aaai.v39i4.32450"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "Semi-supervised 3D Semantic Scene Completion with 2D Vision Foundation Model Guidance",
+    "https://doi.org/10.1609/aaai.v39i6.32698"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "Skip Mamba Diffusion for Monocular 3D Semantic Scene Completion",
+    "https://doi.org/10.1609/aaai.v39i5.32547"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "ViPOcc: Leveraging Visual Priors from Vision Foundation Models for Single-View 3D Occupancy Prediction",
+    "https://doi.org/10.1609/aaai.v39i3.32308"
+  ],
+  [
+    "AAAI 2025 · DOI",
+    "VLScene: Vision-Language Guidance Distillation for Camera-Based 3D Semantic Scene Completion",
+    "https://doi.org/10.1609/aaai.v39i8.32841"
+  ],
+  [
+    "CVPR 2025 · DOI",
+    "DIO: Decomposable Implicit 4D Occupancy-Flow World Model",
+    "https://doi.org/10.1109/cvpr52734.2025.02557"
+  ],
+  [
+    "CVPR 2025 · DOI",
+    "GaussianWorld: Gaussian World Model for Streaming 3D Occupancy Prediction",
+    "https://doi.org/10.1109/cvpr52734.2025.00635"
+  ],
+  [
+    "CVPR 2025 · DOI",
+    "OccMamba: Semantic Occupancy Prediction with State Space Models",
+    "https://doi.org/10.1109/cvpr52734.2025.01116"
+  ],
+  [
+    "CVPR 2025 · DOI",
+    "SGFormer: Satellite-Ground Fusion for 3D Semantic Scene Completion",
+    "https://doi.org/10.1109/cvpr52734.2025.01114"
+  ],
+  [
+    "CVPR 2025 · DOI",
+    "SOAP: Vision-Centric 3D Semantic Scene Completion with Scene-Adaptive Decoder and Occluded Region-Aware View Projection",
+    "https://doi.org/10.1109/cvpr52734.2025.01598"
+  ],
+  [
+    "CVPR 2025 · DOI",
+    "Spatiotemporal Decoupling for Efficient Vision-Based Occupancy Forecasting",
+    "https://doi.org/10.1109/cvpr52734.2025.02081"
+  ],
+  [
+    "CVPR 2025 · DOI",
+    "Three Cars Approaching within 100m! Enhancing Distant Geometry by Tri-Axis Voxel Scanning for Camera-based Semantic Scene Completion",
+    "https://doi.org/10.1109/cvpr52734.2025.01115"
+  ],
+  [
+    "CVPR 2025 · DOI",
+    "UniScene: Unified Occupancy-centric Driving Scene Generation",
+    "https://doi.org/10.1109/cvpr52734.2025.01118"
+  ],
+  [
     "ICCV 2025 · DOI",
     "AGO: Adaptive Grounding for Open World 3D Occupancy Prediction",
     "https://doi.org/10.1109/iccv51701.2025.00809"
@@ -380,31 +440,6 @@
     "https://doi.org/10.1109/icra55743.2025.11127824"
   ],
   [
-    "ICRA 2026 · DOI",
-    "Collaborative Learning of Local 3D Occupancy Prediction and Versatile Global Occupancy Mapping",
-    "https://doi.org/10.1109/icra57385.2026.11696196"
-  ],
-  [
-    "ICRA 2026 · DOI",
-    "ForecastOcc: Vision-based Semantic Occupancy Forecasting",
-    "https://doi.org/10.1109/icra57385.2026.11696893"
-  ],
-  [
-    "ICRA 2026 · DOI",
-    "HiMAP: History-aware Map-occupancy Prediction with Fallback",
-    "https://doi.org/10.1109/icra57385.2026.11696706"
-  ],
-  [
-    "ICRA 2026 · DOI",
-    "MemOcc: Hierarchical Memory for Indoor Continuous Occupancy Mapping",
-    "https://doi.org/10.1109/icra57385.2026.11696303"
-  ],
-  [
-    "ICRA 2026 · DOI",
-    "Vision-Based Panoptic Occupancy Prediction in Urban Environments",
-    "https://doi.org/10.1109/icra57385.2026.11697337"
-  ],
-  [
     "IROS 2025 · DOI",
     "4D-ROLLS: 4D Radar Occupancy Learning via LiDAR Supervision",
     "https://doi.org/10.1109/iros60139.2025.11246471"
@@ -430,39 +465,19 @@
     "https://doi.org/10.1109/iros60139.2025.11247066"
   ],
   [
-    "IROS 2026 · DOI",
-    "Streaming Gaussian Encoding for 4D Panoptic Occupancy Tracking",
-    "https://doi.org/10.1109/iros61738.2026.11777244"
+    "arXiv · AAAI 2022 mention",
+    "Not All Voxels Are Equal: Semantic Scene Completion from the Point-Voxel Perspective",
+    "https://arxiv.org/abs/2112.12925"
   ],
   [
-    "NeurIPS 2026",
-    "AdaOcc: Adaptive 3D Occupancy Prediction for Embodied Tasks",
-    "https://neurips.cc/virtual/2026/poster/152734"
+    "arXiv · AAAI 2021 mention",
+    "Sparse Single Sweep LiDAR Point Cloud Segmentation via Learning Contextual Shape Priors from Scene Completion",
+    "https://arxiv.org/abs/2012.03762"
   ],
   [
-    "NeurIPS 2026",
-    "Aligned Delta-Triplane Transformers as Occupancy World Models",
-    "https://neurips.cc/virtual/2026/poster/152382"
-  ],
-  [
-    "NeurIPS 2026",
-    "Fast-Slow Evolutionary Occupancy Prediction via Controlled Dynamics",
-    "https://neurips.cc/virtual/2026/poster/156095"
-  ],
-  [
-    "NeurIPS 2026",
-    "FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching",
-    "https://neurips.cc/virtual/2026/poster/149840"
-  ],
-  [
-    "NeurIPS 2026",
-    "OccStress: Stress-Testing the 4D Occupancy Forecasting Chain",
-    "https://neurips.cc/virtual/2026/poster/139118"
-  ],
-  [
-    "NeurIPS 2026",
-    "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
-    "https://neurips.cc/virtual/2026/poster/149531"
+    "arXiv · AAAI 2020 mention",
+    "Attention-based Multi-modal Fusion Network for Semantic Scene Completion",
+    "https://arxiv.org/abs/2003.13910"
   ],
   [
     "arXiv",
@@ -633,40 +648,5 @@
     "arXiv",
     "Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occupancy Forecasting",
     "https://arxiv.org/abs/2611.30573"
-  ],
-  [
-    "arXiv · AAAI 2020 mention",
-    "Attention-based Multi-modal Fusion Network for Semantic Scene Completion",
-    "https://arxiv.org/abs/2003.13910"
-  ],
-  [
-    "arXiv · AAAI 2021 mention",
-    "Sparse Single Sweep LiDAR Point Cloud Segmentation via Learning Contextual Shape Priors from Scene Completion",
-    "https://arxiv.org/abs/2012.03762"
-  ],
-  [
-    "arXiv · AAAI 2022 mention",
-    "Not All Voxels Are Equal: Semantic Scene Completion from the Point-Voxel Perspective",
-    "https://arxiv.org/abs/2112.12925"
-  ],
-  [
-    "arXiv · AAAI 2026 mention",
-    "HD$^2$-SSC: High-Dimension High-Density Semantic Scene Completion for Autonomous Driving",
-    "https://arxiv.org/abs/2511.07925"
-  ],
-  [
-    "arXiv · ICLR 2025 mention",
-    "ConcreTizer: Model Inversion Attack via Occupancy Classification and Dispersion Control for 3D Point Cloud Restoration",
-    "https://arxiv.org/abs/2503.06986"
-  ],
-  [
-    "arXiv · ICLR 2025 mention",
-    "DynamicCity: Large-Scale 4D Occupancy Generation from Dynamic Scenes",
-    "https://arxiv.org/abs/2410.18084"
-  ],
-  [
-    "arXiv · ICLR 2025 mention",
-    "Semi-Supervised Vision-Centric 3D Occupancy World Model for Autonomous Driving",
-    "https://arxiv.org/abs/2502.07309"
   ]
 ]

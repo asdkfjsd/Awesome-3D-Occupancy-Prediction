@@ -47,12 +47,15 @@ def check_text(record):
 
 
 def validate(papers, results):
-    ids, urls = {}, set()
+    ids, urls, titles = {}, set(), set()
     for p in papers:
         check_text(p)
         key = p["id"]
         require(key not in ids and re.fullmatch("[a-z0-9-]+", key), key)
         ids[key] = p
+        title = " ".join(p["title"].casefold().split())
+        require(title and title not in titles, f"Missing or duplicate title for {key}")
+        titles.add(title)
         require(p["paper"].startswith("https://") and p["paper"] not in urls, key)
         urls.add(p["paper"])
         if p.get("evidence"):

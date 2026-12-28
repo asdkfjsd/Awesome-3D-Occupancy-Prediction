@@ -16,7 +16,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "Dr.Occ: Depth- and Region-Guided 3D Occupancy from Surround-View Cameras for Autonomous Driving"
   },
   {
     "id": "gauocc",
@@ -36,7 +37,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "Gau-Occ: Geometry-Completed Gaussians for Multi-Modal 3D Occupancy Prediction"
   },
   {
     "id": "occany",
@@ -55,7 +57,8 @@
     ],
     "repo": "valeoai/OccAny",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "OccAny: Generalized Unconstrained Urban 3D Occupancy"
   },
   {
     "id": "queryocc",
@@ -74,7 +77,8 @@
     ],
     "repo": "zenseact/queryocc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "QueryOcc: Query-based Self-Supervision for 3D Semantic Occupancy"
   },
   {
     "id": "shelfocc",
@@ -94,7 +98,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "ShelfOcc: Native 3D Supervision beyond LiDAR for Vision-Based Occupancy Estimation"
   },
   {
     "id": "fdrocc",
@@ -113,7 +118,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "FDR-Occ: Factorized Dense Routing for Full-Spectrum 3D Occupancy Prediction"
   },
   {
     "id": "streamocc",
@@ -155,7 +161,8 @@
     "repo": "yanchi-3dv/PG-Occ",
     "status": "Code",
     "updated": "2026-12-28",
-    "evidence": "https://iclr.cc/virtual/2026/poster/10007596"
+    "evidence": "https://iclr.cc/virtual/2026/poster/10007596",
+    "title": "Progressive Gaussian Transformer with Anisotropy-aware Sampling for Open Vocabulary Occupancy Prediction"
   },
   {
     "id": "daocc",
@@ -175,7 +182,8 @@
     ],
     "repo": "ZYang2077/DAOcc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "DAOcc: 3D Object Detection Assisted Multi-Sensor Fusion for 3D Occupancy Prediction"
   },
   {
     "id": "maafo",
@@ -193,7 +201,8 @@
     ],
     "repo": "iRobotVision/MAAFOcc",
     "status": "Project",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "MAAFOcc: Multimodal adaptive asymmetric fusion based occupancy prediction"
   },
   {
     "id": "drivepi",
@@ -212,7 +221,8 @@
     ],
     "repo": "happinesslz/DrivePI",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "DrivePI: Spatial-aware 4D MLLM for Unified Autonomous Driving Understanding, Perception, Prediction and Planning"
   },
   {
     "id": "flowad",
@@ -231,7 +241,8 @@
     "repo": "AutoLab-SAI-SJTU/FlowAD",
     "status": "Related",
     "updated": "2026-12-28",
-    "evidence": "https://iclr.cc/virtual/2026/poster/10007617"
+    "evidence": "https://iclr.cc/virtual/2026/poster/10007617",
+    "title": "FlowAD: Ego-Scene Interactive Modeling for Autonomous Driving"
   },
   {
     "id": "gf2",
@@ -250,7 +261,8 @@
     ],
     "repo": "huang-yh/GaussianFormer",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "GaussianFormer-2: Probabilistic Gaussian Superposition for Efficient 3D Occupancy Prediction"
   },
   {
     "id": "sdg",
@@ -269,7 +281,8 @@
     ],
     "repo": "DzpLab/SDGOCC",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "SDGOCC: Semantic and Depth-Guided Bird’s-Eye View Transformation for 3D Multimodal Occupancy Prediction"
   },
   {
     "id": "stcocc",
@@ -289,7 +302,8 @@
     ],
     "repo": "lzzzzzm/STCOcc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "STCOcc: Sparse Spatial-Temporal Cascade Renovation for 3D Occupancy and Scene Flow Prediction"
   },
   {
     "id": "alocc",
@@ -309,7 +323,8 @@
     ],
     "repo": "cdb342/ALOcc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "ALOcc: Adaptive Lifting-Based 3D Semantic Occupancy and Cost Volume-Based Flow Predictions"
   },
   {
     "id": "causal",
@@ -349,7 +364,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "RIOcc: Efficient Cross-Modal Fusion Transformer with Collaborative Feature Refinement for 3D Semantic Occupancy Prediction"
   },
   {
     "id": "quadric",
@@ -368,7 +384,8 @@
     ],
     "repo": "zuosc19/QuadricFormer",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "QuadricFormer: Scene as Superquadrics for 3D Semantic Occupancy Prediction"
   },
   {
     "id": "voxdet",
@@ -387,7 +404,8 @@
     ],
     "repo": "vita-epfl/VoxDet",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "VoxDet: Rethinking 3D Semantic Occupancy Prediction as Dense Object Detection"
   },
   {
     "id": "ming",
@@ -406,7 +424,8 @@
     ],
     "repo": "DanielMing123/OCCFusion",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "OccFusion: Multi-Sensor Fusion Framework for 3D Semantic Occupancy Prediction"
   },
   {
     "id": "sfm",
@@ -425,7 +444,8 @@
     ],
     "repo": "PRBonn/SfmOcc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "SfmOcc: Vision-Based 3D Semantic Occupancy Prediction in Urban Environments"
   },
   {
     "id": "preworld",
@@ -445,7 +465,8 @@
     "repo": "getterupper/PreWorld",
     "status": "Code",
     "updated": "2026-12-28",
-    "evidence": "https://iclr.cc/virtual/2025/poster/28213"
+    "evidence": "https://iclr.cc/virtual/2025/poster/28213",
+    "title": "Semi-Supervised Vision-Centric 3D Occupancy World Model for Autonomous Driving"
   },
   {
     "id": "cotr",
@@ -464,7 +485,8 @@
     ],
     "repo": "NotACracker/COTR",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "COTR: Compact Occupancy TRansformer for Vision-based 3D Occupancy Prediction"
   },
   {
     "id": "pano",
@@ -483,7 +505,8 @@
     ],
     "repo": "Robertwyq/PanoOcc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "PanoOcc: Unified Occupancy Representation for Camera-based 3D Panoptic Segmentation"
   },
   {
     "id": "gf",
@@ -502,7 +525,8 @@
     ],
     "repo": "huang-yh/GaussianFormer",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "GaussianFormer: Scene as Gaussians for Vision-Based 3D Semantic Occupancy Prediction"
   },
   {
     "id": "sparse",
@@ -522,7 +546,8 @@
     ],
     "repo": "MCG-NJU/SparseOcc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "Fully Sparse 3D Occupancy Prediction"
   },
   {
     "id": "opus",
@@ -540,7 +565,8 @@
     ],
     "repo": "jbwang1997/OPUS",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "OPUS: Occupancy Prediction Using a Sparse Set"
   },
   {
     "id": "rad",
@@ -559,7 +585,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "RadOcc: Learning Cross-Modality Occupancy Knowledge through Rendering Assisted Distillation"
   },
   {
     "id": "render",
@@ -578,7 +605,8 @@
     ],
     "repo": "pmj110119/RenderOcc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "RenderOcc: Vision-Centric 3D Occupancy Prediction with 2D Rendering Supervision"
   },
   {
     "id": "zhang",
@@ -598,7 +626,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "OccFusion: Depth Estimation Free Multi-sensor Fusion for 3D Occupancy Prediction"
   },
   {
     "id": "world",
@@ -617,7 +646,8 @@
     ],
     "repo": "wzzheng/OccWorld",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "OccWorld: Learning a 3D Occupancy World Model for Autonomous Driving"
   },
   {
     "id": "tpv",
@@ -636,7 +666,8 @@
     ],
     "repo": "wzzheng/TPVFormer",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "Tri-Perspective View for Vision-Based 3D Semantic Occupancy Prediction"
   },
   {
     "id": "occformer",
@@ -656,7 +687,8 @@
     ],
     "repo": "zhangyp15/OccFormer",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "OccFormer: Dual-path Transformer for Vision-based 3D Semantic Occupancy Prediction"
   },
   {
     "id": "surround",
@@ -675,7 +707,8 @@
     ],
     "repo": "weiyithu/SurroundOcc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "SurroundOcc: Multi-Camera 3D Occupancy Prediction for Autonomous Driving"
   },
   {
     "id": "voxformer",
@@ -694,7 +727,8 @@
     ],
     "repo": "NVlabs/VoxFormer",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "VoxFormer: Sparse Voxel Transformer for Camera-based 3D Semantic Scene Completion"
   },
   {
     "id": "mono",
@@ -713,7 +747,8 @@
     ],
     "repo": "astra-vision/MonoScene",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "MonoScene: Monocular 3D Semantic Scene Completion"
   },
   {
     "id": "lmsc",
@@ -732,7 +767,8 @@
     ],
     "repo": "astra-vision/LMSCNet",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "LMSCNet: Lightweight Multiscale 3D Semantic Completion"
   },
   {
     "id": "bevformer",
@@ -750,7 +786,8 @@
     ],
     "repo": "fundamentalvision/BEVFormer",
     "status": "Related",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers"
   },
   {
     "id": "evo",
@@ -769,7 +806,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning"
   },
   {
     "id": "flash",
@@ -787,7 +825,8 @@
     ],
     "repo": "Yzichen/FlashOCC",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "FlashOcc: Fast and Memory-Efficient Occupancy Prediction via Channel-to-Height Plugin"
   },
   {
     "id": "fb",
@@ -806,7 +845,8 @@
     ],
     "repo": "NVlabs/FB-BEV",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "FB-OCC: 3D Occupancy Prediction based on Forward-Backward View Transformation"
   },
   {
     "id": "pado",
@@ -826,7 +866,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "PaDO: Bridging Sparse Detection and Dense Occupancy for 3D Panoptic Driving Scene Understanding"
   },
   {
     "id": "rcg",
@@ -847,7 +888,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction"
   },
   {
     "id": "streamwu",
@@ -867,7 +909,8 @@
     ],
     "repo": "jupwalker/StreamOcc",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting"
   },
   {
     "id": "cowm",
@@ -888,7 +931,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting"
   },
   {
     "id": "obsocc",
@@ -909,7 +953,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes"
   },
   {
     "id": "vggtocc",
@@ -1203,7 +1248,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "S2GO: Streaming Sparse Gaussian Occupancy"
   },
   {
     "id": "occdriver",
@@ -1223,7 +1269,8 @@
     ],
     "repo": null,
     "status": "Unverified",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "OccDriver: Future Occupancy Guided Dual-branch Trajectory Planner in Autonomous Driving"
   },
   {
     "id": "prophet",
@@ -1243,7 +1290,8 @@
     ],
     "repo": "JLChen-C/OccProphet",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "OccProphet: Pushing the Efficiency Frontier of Camera-Only 4D Occupancy Forecasting with an Observer-Forecaster-Refiner Framework"
   },
   {
     "id": "dynamiccity",
@@ -1263,6 +1311,7 @@
     ],
     "repo": "3DTopia/DynamicCity",
     "status": "Code",
-    "updated": "2026-12-28"
+    "updated": "2026-12-28",
+    "title": "DynamicCity: Large-Scale 4D Occupancy Generation from Dynamic Scenes"
   }
 ]

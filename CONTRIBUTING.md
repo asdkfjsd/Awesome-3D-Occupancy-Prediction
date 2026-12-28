@@ -20,7 +20,7 @@ git diff --check
 
 ## Daily conference watch
 
-[GitHub Actions](../../actions/workflows/occ-watch.yml) runs at 01:00 UTC (09:00 in China). Use Run workflow to retry. Only the candidate queue and its Markdown view are committed automatically. The job needs no personal token. GitHub may delay scheduled runs or disable schedules in public repositories after 60 days of inactivity.
+[GitHub Actions](https://github.com/asdkfjsd/Awesome-3D-Occupancy-Prediction/actions/workflows/occ-watch.yml) runs at 01:00 UTC (09:00 in China). Use Run workflow to retry. Only the candidate queue and its Markdown view are committed automatically. The job needs no personal token. GitHub may delay scheduled runs or disable schedules in public repositories after 60 days of inactivity.
 
 The scanner checks recent arXiv titles and venue mentions, public conference programs, and Crossref records. Some programs are partial or published late. Check run logs for source failures. Keep prior candidates across outages. A keyword match alone does not establish relevance, acceptance or code availability.
 

@@ -5,6 +5,7 @@ import html
 import json
 import re
 import time
+import unicodedata
 import urllib.parse as url
 import urllib.request as http
 import xml.etree.ElementTree as ET
@@ -29,7 +30,7 @@ CONTEXT = re.compile(r"\b[34]D|semantic|forecast|driv|vehicle|lidar|scene comple
 
 
 def norm(s):
-    return re.sub("[^a-z0-9]", "", s.lower())
+    return re.sub("[^a-z0-9]", "", unicodedata.normalize("NFKC", s).lower())
 
 
 def relevant(title):
@@ -130,7 +131,7 @@ def write_queue(rows, papers, ignored):
     known = {p["paper"] for p in papers} | {p.get("evidence") for p in papers} | set(ignored)
     accepted = {(norm(p["method"].split(" (")[0]), f"{p['venue']} {p['year']}") for p in papers
                 if p["venue"] not in {"arXiv", "Report"}}
-    titles = {norm(p["title"]) for p in papers if p.get("title")}
+    titles = {norm(p["title"]) for p in papers if p.get("title") and p["venue"] not in {"arXiv", "Report"}}
     unique = {}
     for label, title, addr in rows:
         title = clean(title)
@@ -144,7 +145,11 @@ def write_queue(rows, papers, ignored):
             continue
         if key not in unique or unique[key][0].startswith("arXiv") and not label.startswith("arXiv"):
             unique[key] = (label, title, addr)
-    rows = sorted(unique.values(), key=lambda x: (x[0], x[1].lower()))
+    def order(record):
+        label, title, _ = record
+        year = re.search(r"20\d{2}", label)
+        return (-(int(year[0]) if year else 0), label, title.lower())
+    rows = sorted(unique.values(), key=order)
     data = json.dumps(rows, ensure_ascii=False, indent=2) + "\n"
     md = ["# Papers awaiting review", "", "[Verified catalogue](README.md) · [Conference tracker](Conferences.md)", "",
           "GitHub Actions scans public metadata daily. These are keyword matches. A conference name in an arXiv comment "
