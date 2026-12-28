@@ -156,6 +156,11 @@
   ],
   [
     "CVPR 2025 · DOI",
+    "SOAP: Vision-Centric 3D Semantic Scene Completion with Scene-Adaptive Decoder and Occluded Region-Aware View Projection",
+    "https://doi.org/10.1109/cvpr52734.2025.01598"
+  ],
+  [
+    "CVPR 2025 · DOI",
     "Spatiotemporal Decoupling for Efficient Vision-Based Occupancy Forecasting",
     "https://doi.org/10.1109/cvpr52734.2025.02081"
   ],
@@ -461,6 +466,11 @@
   ],
   [
     "arXiv",
+    "A Spatiotemporal Approach to Tri-Perspective Representation for 3D Semantic Occupancy Prediction",
+    "https://arxiv.org/abs/2401.13785"
+  ],
+  [
+    "arXiv",
     "A2O: Asset-to-Occupancy for Vision-Only Semantic 3D Occupancy Auto-Labeling",
     "https://arxiv.org/abs/2612.05727"
   ],
@@ -566,6 +576,11 @@
   ],
   [
     "arXiv",
+    "RayLift: Beyond Rank-One Lifting for 3D Occupancy Prediction",
+    "https://arxiv.org/abs/2612.26376"
+  ],
+  [
+    "arXiv",
     "Rectifying Class-Agnostic Supervision for Open-Vocabulary 3D Occupancy Prediction",
     "https://arxiv.org/abs/2612.30791"
   ],
@@ -618,5 +633,40 @@
     "arXiv",
     "Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occupancy Forecasting",
     "https://arxiv.org/abs/2611.30573"
+  ],
+  [
+    "arXiv · AAAI 2020 mention",
+    "Attention-based Multi-modal Fusion Network for Semantic Scene Completion",
+    "https://arxiv.org/abs/2003.13910"
+  ],
+  [
+    "arXiv · AAAI 2021 mention",
+    "Sparse Single Sweep LiDAR Point Cloud Segmentation via Learning Contextual Shape Priors from Scene Completion",
+    "https://arxiv.org/abs/2012.03762"
+  ],
+  [
+    "arXiv · AAAI 2022 mention",
+    "Not All Voxels Are Equal: Semantic Scene Completion from the Point-Voxel Perspective",
+    "https://arxiv.org/abs/2112.12925"
+  ],
+  [
+    "arXiv · AAAI 2026 mention",
+    "HD$^2$-SSC: High-Dimension High-Density Semantic Scene Completion for Autonomous Driving",
+    "https://arxiv.org/abs/2511.07925"
+  ],
+  [
+    "arXiv · ICLR 2025 mention",
+    "ConcreTizer: Model Inversion Attack via Occupancy Classification and Dispersion Control for 3D Point Cloud Restoration",
+    "https://arxiv.org/abs/2503.06986"
+  ],
+  [
+    "arXiv · ICLR 2025 mention",
+    "DynamicCity: Large-Scale 4D Occupancy Generation from Dynamic Scenes",
+    "https://arxiv.org/abs/2410.18084"
+  ],
+  [
+    "arXiv · ICLR 2025 mention",
+    "Semi-Supervised Vision-Centric 3D Occupancy World Model for Autonomous Driving",
+    "https://arxiv.org/abs/2502.07309"
   ]
 ]

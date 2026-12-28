@@ -4,7 +4,7 @@
 
 GitHub Actions scans public metadata daily. These are keyword matches. A conference name in an arXiv comment is a lead only. Check the official venue, abstract, scope and repository before adding a paper.
 
-**124 candidates**
+**134 candidates**
 
 | Source | Title |
 |---|---|
@@ -39,6 +39,7 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | CVPR 2025 · DOI | [GaussianWorld: Gaussian World Model for Streaming 3D Occupancy Prediction](https://doi.org/10.1109/cvpr52734.2025.00635) |
 | CVPR 2025 · DOI | [OccMamba: Semantic Occupancy Prediction with State Space Models](https://doi.org/10.1109/cvpr52734.2025.01116) |
 | CVPR 2025 · DOI | [SGFormer: Satellite-Ground Fusion for 3D Semantic Scene Completion](https://doi.org/10.1109/cvpr52734.2025.01114) |
+| CVPR 2025 · DOI | [SOAP: Vision-Centric 3D Semantic Scene Completion with Scene-Adaptive Decoder and Occluded Region-Aware View Projection](https://doi.org/10.1109/cvpr52734.2025.01598) |
 | CVPR 2025 · DOI | [Spatiotemporal Decoupling for Efficient Vision-Based Occupancy Forecasting](https://doi.org/10.1109/cvpr52734.2025.02081) |
 | CVPR 2025 · DOI | [Three Cars Approaching within 100m! Enhancing Distant Geometry by Tri-Axis Voxel Scanning for Camera-based Semantic Scene Completion](https://doi.org/10.1109/cvpr52734.2025.01115) |
 | CVPR 2025 · DOI | [UniScene: Unified Occupancy-centric Driving Scene Generation](https://doi.org/10.1109/cvpr52734.2025.01118) |
@@ -100,6 +101,7 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | NeurIPS 2026 | [FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching](https://neurips.cc/virtual/2026/poster/149840) |
 | NeurIPS 2026 | [OccStress: Stress-Testing the 4D Occupancy Forecasting Chain](https://neurips.cc/virtual/2026/poster/139118) |
 | NeurIPS 2026 | [Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views](https://neurips.cc/virtual/2026/poster/149531) |
+| arXiv | [A Spatiotemporal Approach to Tri-Perspective Representation for 3D Semantic Occupancy Prediction](https://arxiv.org/abs/2401.13785) |
 | arXiv | [A2O: Asset-to-Occupancy for Vision-Only Semantic 3D Occupancy Auto-Labeling](https://arxiv.org/abs/2612.05727) |
 | arXiv | [AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling](https://arxiv.org/abs/2612.01672) |
 | arXiv | [CGOcc: Learning Cross-Gaussian Dependencies for 3D Semantic Occupancy Prediction](https://arxiv.org/abs/2611.15692) |
@@ -121,6 +123,7 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | arXiv | [OVM-Occ: Open-Vocabulary Monocular Occupancy Prediction via Geometry-Aware Vision-Language Distillation](https://arxiv.org/abs/2610.35312) |
 | arXiv | [Panoramic Multimodal Semantic Occupancy Prediction for Quadruped Robots](https://arxiv.org/abs/2603.13108) |
 | arXiv | [PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models](https://arxiv.org/abs/2611.37459) |
+| arXiv | [RayLift: Beyond Rank-One Lifting for 3D Occupancy Prediction](https://arxiv.org/abs/2612.26376) |
 | arXiv | [Rectifying Class-Agnostic Supervision for Open-Vocabulary 3D Occupancy Prediction](https://arxiv.org/abs/2612.30791) |
 | arXiv | [RiskWorld: Risk-Aware World Modeling with Flow-Guided Occupancy Evolution for Selective Trajectory Planning in Automated Driving](https://arxiv.org/abs/2609.18442) |
 | arXiv | [Seeing 3D Occupancy Through Scene-Adaptive Projection](https://arxiv.org/abs/2611.28629) |
@@ -132,3 +135,10 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | arXiv | [VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling](https://arxiv.org/abs/2611.20507) |
 | arXiv | [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](https://arxiv.org/abs/2612.40194) |
 | arXiv | [Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occupancy Forecasting](https://arxiv.org/abs/2611.30573) |
+| arXiv · AAAI 2020 mention | [Attention-based Multi-modal Fusion Network for Semantic Scene Completion](https://arxiv.org/abs/2003.13910) |
+| arXiv · AAAI 2021 mention | [Sparse Single Sweep LiDAR Point Cloud Segmentation via Learning Contextual Shape Priors from Scene Completion](https://arxiv.org/abs/2012.03762) |
+| arXiv · AAAI 2022 mention | [Not All Voxels Are Equal: Semantic Scene Completion from the Point-Voxel Perspective](https://arxiv.org/abs/2112.12925) |
+| arXiv · AAAI 2026 mention | [HD$^2$-SSC: High-Dimension High-Density Semantic Scene Completion for Autonomous Driving](https://arxiv.org/abs/2511.07925) |
+| arXiv · ICLR 2025 mention | [ConcreTizer: Model Inversion Attack via Occupancy Classification and Dispersion Control for 3D Point Cloud Restoration](https://arxiv.org/abs/2503.06986) |
+| arXiv · ICLR 2025 mention | [DynamicCity: Large-Scale 4D Occupancy Generation from Dynamic Scenes](https://arxiv.org/abs/2410.18084) |
+| arXiv · ICLR 2025 mention | [Semi-Supervised Vision-Centric 3D Occupancy World Model for Autonomous Driving](https://arxiv.org/abs/2502.07309) |
