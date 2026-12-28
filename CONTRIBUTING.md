@@ -1,0 +1,24 @@
+# Maintaining the catalogue
+
+Edit [papers.json](data/papers.json) and [benchmarks.json](data/benchmarks.json). The three catalogue pages are generated. Python 3.9+ is sufficient.
+
+```sh
+python scripts/generate_readme.py
+python scripts/generate_readme.py --check
+git diff --check
+```
+
+## Papers
+
+- Check the abstract, publisher proceedings or journal record, and the authors' project. Prefer a stable paper URL. Write the problem in a short phrase using the abstract's terminology. Summarize the mechanism in your own words.
+- Keep the same ID when a preprint gets accepted. Use the conference year or journal issue year when assigned. Use the online year until the issue is available. For example, [DAOcc](https://doi.org/10.1109/TCSVT.2025.3610634) appeared online in 2025 and in the February 2026 issue.
+- Use an author qualifier for names shared by different papers. Search by title, arXiv identifier and authors before adding a record. Set `updated` to the revision date in YYYY-MM-DD format.
+- Choose one primary task and one or more topics defined in [the generator](scripts/generate_readme.py). Sections sort by descending year. The editable `PRIORITY` list places selected major venues first within a year. This is a reading order.
+- List inference inputs. Mark a public implementation as Code, a documentation-only repository as Project and a related implementation as Related. Use Unverified with a null repo if no public project is confirmed. Inspect the files before marking a release. Code availability does not imply that training has been reproduced.
+- Recheck new papers, acceptance notices and code releases regularly. Record meaningful changes only.
+
+## Evaluation
+
+Use one row per configuration. Record dataset, split, label set size, inference modality, training visibility mask, backbone, image size, paper URL and table number. Keep different training schedules, re-evaluations and supervision sources separate. Leave unknown measurements null. Give the hardware for every FPS value. Add a new grouping field before mixing forecasting horizons or incompatible evaluation protocols.
+
+Only public metadata and independently traceable results belong here. Keep notes, manuscripts, private experiment logs and credentials out of commits.

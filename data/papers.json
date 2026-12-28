@@ -1,0 +1,805 @@
+[
+  {
+    "id": "drocc",
+    "method": "Dr.Occ",
+    "venue": "CVPR",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2603.01007",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Voxels",
+    "problem": "Geometric misalignment and spatial class imbalance",
+    "idea": "Use dense depth to align voxels and route regions to specialized experts.",
+    "topics": [
+      "depth",
+      "imbalance"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "gauocc",
+    "method": "Gau-Occ",
+    "venue": "CVPR",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2603.22852",
+    "task": "3D",
+    "modality": "C+L",
+    "representation": "Gaussians",
+    "problem": "Cost of dense voxel or BEV tensors",
+    "idea": "Complete LiDAR geometry, seed Gaussians and sample image features at their anchors.",
+    "topics": [
+      "fusion",
+      "cost",
+      "geometry"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "occany",
+    "method": "OccAny",
+    "venue": "CVPR",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2603.23502",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Metric occupancy",
+    "problem": "Uncalibrated scenes outside the training domain",
+    "idea": "Combine segmentation cues with geometry rendered from novel views.",
+    "topics": [
+      "generalization",
+      "geometry"
+    ],
+    "repo": "valeoai/OccAny",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "queryocc",
+    "method": "QueryOcc",
+    "venue": "CVPR",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2511.17221",
+    "task": "3D",
+    "modality": "C",
+    "representation": "4D queries",
+    "problem": "Spatial precision and scalability of 3D supervision",
+    "idea": "Sample independent space-time queries to learn continuous occupancy from sensor data.",
+    "topics": [
+      "labels",
+      "geometry"
+    ],
+    "repo": "zenseact/queryocc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "shelfocc",
+    "method": "ShelfOcc",
+    "venue": "CVPR",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2511.15396",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Voxel labels",
+    "problem": "Geometric inconsistencies and depth bleeding",
+    "idea": "Fuse image-derived geometry and semantics into 3D pseudo-labels for occupancy training.",
+    "topics": [
+      "bleeding",
+      "depth",
+      "labels"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "fdrocc",
+    "method": "FDR-Occ",
+    "venue": "ECCV",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2607.03822",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Global grid + planes",
+    "problem": "Locality bottleneck in camera-ray projection",
+    "idea": "Combine global factorized routing with local projections that preserve surface detail.",
+    "topics": [
+      "geometry",
+      "cost"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "streamocc",
+    "method": "StreamOcc",
+    "venue": "ECCV",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2503.22087",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Voxels + queries",
+    "problem": "Warping distortions and motion misalignment",
+    "idea": "Correct warped voxel features and inject instance features into moving regions.",
+    "topics": [
+      "time",
+      "geometry"
+    ],
+    "repo": "moonseokha/StreamOcc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "pgocc",
+    "method": "PG-Occ",
+    "venue": "ICLR",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2510.04759",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Gaussians",
+    "problem": "Small objects in sparse open-vocabulary scenes",
+    "idea": "Densify Gaussians progressively and sample features according to their shape.",
+    "topics": [
+      "vocab",
+      "cost",
+      "geometry"
+    ],
+    "repo": "yanchi-3dv/PG-Occ",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "daocc",
+    "method": "DAOcc",
+    "venue": "IEEE TCSVT",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2409.19972",
+    "task": "3D",
+    "modality": "C+L",
+    "representation": "BEV",
+    "problem": "Limited supervision for fused features",
+    "idea": "Train with an auxiliary 3D detector and extend the BEV view range.",
+    "topics": [
+      "fusion",
+      "labels",
+      "cost"
+    ],
+    "repo": "ZYang2077/DAOcc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "maafo",
+    "method": "MAAFOcc",
+    "venue": "KBS",
+    "year": 2026,
+    "paper": "https://doi.org/10.1016/j.knosys.2026.116032",
+    "task": "3D",
+    "modality": "C+L",
+    "representation": "BEV",
+    "problem": "Symmetric fusion and weak feature alignment",
+    "idea": "Align channels across sensors and adapt the weight of each stream to the task.",
+    "topics": [
+      "fusion"
+    ],
+    "repo": "iRobotVision/MAAFOcc",
+    "status": "Project",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "drivepi",
+    "method": "DrivePI",
+    "venue": "CVPR",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2512.12799",
+    "task": "4D",
+    "modality": "C+L",
+    "representation": "BEV tokens",
+    "problem": "Fine-grained 3D outputs from multimodal language models",
+    "idea": "Decode occupancy, flow and driving actions in parallel from spatial features.",
+    "topics": [
+      "time",
+      "geometry"
+    ],
+    "repo": "happinesslz/DrivePI",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "flowad",
+    "method": "FlowAD",
+    "venue": "ICLR",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2603.13399",
+    "task": "4D",
+    "modality": "C",
+    "representation": "Relative flow",
+    "problem": "Missing ego-motion feedback in scene models",
+    "idea": "Use scene flow relative to the ego vehicle to model how motion changes observations.",
+    "topics": [
+      "time"
+    ],
+    "repo": "AutoLab-SAI-SJTU/FlowAD",
+    "status": "Related",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "gf2",
+    "method": "GaussianFormer-2",
+    "venue": "CVPR",
+    "year": 2025,
+    "paper": "https://arxiv.org/abs/2412.04384",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Gaussians",
+    "problem": "Gaussians spent on empty regions",
+    "idea": "Combine local occupancy probabilities and model semantics separately.",
+    "topics": [
+      "cost",
+      "geometry"
+    ],
+    "repo": "huang-yh/GaussianFormer",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "sdg",
+    "method": "SDG-OCC",
+    "venue": "CVPR",
+    "year": 2025,
+    "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Duan_SDGOCC_Semantic_and_Depth-Guided_Birds-Eye_View_Transformation_for_3D_Multimodal_CVPR_2025_paper.pdf",
+    "task": "3D",
+    "modality": "C+L",
+    "representation": "BEV",
+    "problem": "Inaccurate depth estimation in image lifting",
+    "idea": "Guide the view transform with LiDAR depth and semantics, then distill fused features.",
+    "topics": [
+      "depth",
+      "fusion"
+    ],
+    "repo": "DzpLab/SDGOCC",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "stcocc",
+    "method": "STCOcc",
+    "venue": "CVPR",
+    "year": 2025,
+    "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liao_STCOcc_Sparse_Spatial-Temporal_Cascade_Renovation_for_3D_Occupancy_and_Scene_CVPR_2025_paper.pdf",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Voxels",
+    "problem": "Loss of local detail in implicit spatial and temporal modeling",
+    "idea": "Refine occupied regions in stages with sparse occlusion-aware attention.",
+    "topics": [
+      "time",
+      "occlusion",
+      "geometry"
+    ],
+    "repo": "lzzzzzm/STCOcc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "alocc",
+    "method": "ALOcc",
+    "venue": "ICCV",
+    "year": 2025,
+    "paper": "https://arxiv.org/abs/2411.07725",
+    "task": "3D",
+    "modality": "C",
+    "representation": "BEV / voxels",
+    "problem": "Reliance on depth priors during lifting",
+    "idea": "Denoise depth during lifting and align 2D and 3D semantic prototypes.",
+    "topics": [
+      "depth",
+      "occlusion",
+      "time"
+    ],
+    "repo": "cdb342/ALOcc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "causal",
+    "method": "CausalOcc",
+    "venue": "ICCV",
+    "year": 2025,
+    "paper": "https://arxiv.org/abs/2509.08388",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Lifted voxels",
+    "problem": "Cascading errors in modular pipelines",
+    "idea": "Use a causal loss to control how voxel gradients reach image features.",
+    "topics": [
+      "depth",
+      "geometry"
+    ],
+    "repo": "cdb342/CausalOcc",
+    "status": "Project",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "riocc",
+    "method": "RIOcc",
+    "venue": "ICCV",
+    "year": 2025,
+    "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Fan_RIOcc_Efficient_Cross-Modal_Fusion_Transformer_with_Collaborative_Feature_Refinement_for_ICCV_2025_paper.pdf",
+    "task": "3D",
+    "modality": "C+L",
+    "representation": "BEV",
+    "problem": "Occluded targets and distant information",
+    "idea": "Refine each sensor stream and fuse multiscale BEV features with attention.",
+    "topics": [
+      "fusion",
+      "occlusion",
+      "cost"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "quadric",
+    "method": "QuadricFormer",
+    "venue": "NeurIPS",
+    "year": 2025,
+    "paper": "https://arxiv.org/abs/2506.10977",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Superquadrics",
+    "problem": "Ellipsoidal shape prior limits object geometry",
+    "idea": "Learn superquadric shapes to represent objects with fewer primitives.",
+    "topics": [
+      "geometry",
+      "cost"
+    ],
+    "repo": "zuosc19/QuadricFormer",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "voxdet",
+    "method": "VoxDet",
+    "venue": "NeurIPS",
+    "year": 2025,
+    "paper": "https://arxiv.org/abs/2506.04623",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Voxel offsets",
+    "problem": "Incomplete instances and ambiguous boundaries",
+    "idea": "Derive instance offsets from voxel labels and predict them alongside semantics.",
+    "topics": [
+      "instances",
+      "geometry"
+    ],
+    "repo": "vita-epfl/VoxDet",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "ming",
+    "method": "OccFusion (Ming)",
+    "venue": "IEEE T-IV",
+    "year": 2025,
+    "paper": "https://arxiv.org/abs/2403.01644",
+    "task": "3D",
+    "modality": "C+L+R",
+    "representation": "BEV + voxels",
+    "problem": "Sensitivity to lighting and weather",
+    "idea": "Fuse camera features with LiDAR and surround radar for robust perception.",
+    "topics": [
+      "fusion",
+      "generalization"
+    ],
+    "repo": "DanielMing123/OCCFusion",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "sfm",
+    "method": "SfmOcc",
+    "venue": "IEEE RA-L",
+    "year": 2025,
+    "paper": "https://ieeexplore.ieee.org/document/10947319/",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Voxels",
+    "problem": "Dependence on manual or LiDAR labels",
+    "idea": "Build pseudo-labels from multi-view geometry and open-vocabulary semantic maps.",
+    "topics": [
+      "labels",
+      "vocab"
+    ],
+    "repo": "PRBonn/SfmOcc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "preworld",
+    "method": "PreWorld",
+    "venue": "ICLR",
+    "year": 2025,
+    "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9c979c7a7bcc6a791c3b492697f97e1e-Paper-Conference.pdf",
+    "task": "Forecast",
+    "modality": "C",
+    "representation": "Voxel fields",
+    "problem": "High annotation cost for outdoor 3D scenes",
+    "idea": "Pretrain a world model with rendered 2D signals before supervised 3D fine-tuning.",
+    "topics": [
+      "labels",
+      "time"
+    ],
+    "repo": "getterupper/PreWorld",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "cotr",
+    "method": "COTR",
+    "venue": "CVPR",
+    "year": 2024,
+    "paper": "https://arxiv.org/abs/2312.01919",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Compact voxels",
+    "problem": "Geometry lost in compressed views",
+    "idea": "Encode a compact 3D volume and decode grouped semantic masks.",
+    "topics": [
+      "geometry",
+      "cost"
+    ],
+    "repo": "NotACracker/COTR",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "pano",
+    "method": "PanoOcc",
+    "venue": "CVPR",
+    "year": 2024,
+    "paper": "https://arxiv.org/abs/2306.10013",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Voxels",
+    "problem": "Fragmented perception of objects and background",
+    "idea": "Unify semantic and instance prediction with coarse-to-fine voxel queries.",
+    "topics": [
+      "instances",
+      "time"
+    ],
+    "repo": "Robertwyq/PanoOcc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "gf",
+    "method": "GaussianFormer",
+    "venue": "ECCV",
+    "year": 2024,
+    "paper": "https://arxiv.org/abs/2405.17429",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Gaussians",
+    "problem": "Dense grids ignore sparsity and object scale",
+    "idea": "Refine semantic Gaussians from images and splat them into occupancy grids.",
+    "topics": [
+      "cost",
+      "geometry"
+    ],
+    "repo": "huang-yh/GaussianFormer",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "sparse",
+    "method": "SparseOcc (Liu)",
+    "venue": "ECCV",
+    "year": 2024,
+    "paper": "https://arxiv.org/abs/2312.17118",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Sparse voxels",
+    "problem": "Cost of dense volumes and depth-axis penalties",
+    "idea": "Decode sparse voxels with mask-guided sampling and evaluate surfaces with RayIoU.",
+    "topics": [
+      "cost",
+      "depth",
+      "instances"
+    ],
+    "repo": "MCG-NJU/SparseOcc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "opus",
+    "method": "OPUS",
+    "venue": "NeurIPS",
+    "year": 2024,
+    "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/file/d8ca28a32c05cd3b9b0940e43720f31b-Paper-Conference.pdf",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Point sets",
+    "problem": "Computation spent on empty voxels",
+    "idea": "Predict sets of occupied points directly with transformer queries.",
+    "topics": [
+      "cost"
+    ],
+    "repo": "jbwang1997/OPUS",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "rad",
+    "method": "RadOcc",
+    "venue": "AAAI",
+    "year": 2024,
+    "paper": "https://arxiv.org/abs/2312.11829",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Rendered voxels",
+    "problem": "Absence of geometric priors in images",
+    "idea": "Distill rendered depth and semantics from a multimodal teacher into a camera model.",
+    "topics": [
+      "depth",
+      "fusion"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "render",
+    "method": "RenderOcc",
+    "venue": "ICRA",
+    "year": 2024,
+    "paper": "https://arxiv.org/abs/2309.09502",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Density + semantics",
+    "problem": "Sparse viewpoints for 2D rendering supervision",
+    "idea": "Sample auxiliary rays from adjacent frames to supervise volume rendering.",
+    "topics": [
+      "labels",
+      "time"
+    ],
+    "repo": "pmj110119/RenderOcc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "zhang",
+    "method": "OccFusion (Zhang)",
+    "venue": "ACCV",
+    "year": 2024,
+    "paper": "https://arxiv.org/abs/2403.05329",
+    "task": "3D",
+    "modality": "C+L",
+    "representation": "Points + voxels",
+    "problem": "Ill-posed depth estimation in sensor fusion",
+    "idea": "Match images to LiDAR points directly and refine selected voxels with an active decoder.",
+    "topics": [
+      "depth",
+      "fusion",
+      "cost"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "world",
+    "method": "OccWorld",
+    "venue": "ECCV",
+    "year": 2024,
+    "paper": "https://arxiv.org/abs/2311.16038",
+    "task": "Forecast",
+    "modality": "Occ",
+    "representation": "Discrete tokens",
+    "problem": "Object boxes miss fine-grained scene evolution",
+    "idea": "Forecast occupancy tokens and ego motion with a temporal transformer.",
+    "topics": [
+      "time",
+      "geometry"
+    ],
+    "repo": "wzzheng/OccWorld",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "tpv",
+    "method": "TPVFormer",
+    "venue": "CVPR",
+    "year": 2023,
+    "paper": "https://arxiv.org/abs/2302.07817",
+    "task": "3D",
+    "modality": "C",
+    "representation": "TPV",
+    "problem": "Fine 3D structure lost in a single plane",
+    "idea": "Project points onto three perpendicular planes and sum their sampled features.",
+    "topics": [
+      "geometry",
+      "cost"
+    ],
+    "repo": "wzzheng/TPVFormer",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "occformer",
+    "method": "OccFormer",
+    "venue": "ICCV",
+    "year": 2023,
+    "paper": "https://arxiv.org/abs/2304.05316",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Voxels",
+    "problem": "Efficient long-range encoding of 3D volumes",
+    "idea": "Process local horizontal slices and global scene context in two paths.",
+    "topics": [
+      "cost",
+      "geometry",
+      "imbalance"
+    ],
+    "repo": "zhangyp15/OccFormer",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "surround",
+    "method": "SurroundOcc",
+    "venue": "ICCV",
+    "year": 2023,
+    "paper": "https://arxiv.org/abs/2303.09551",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Voxels",
+    "problem": "Objects with arbitrary shapes and classes",
+    "idea": "Lift multiscale image features into 3D and fuse multiple sweeps for dense labels.",
+    "topics": [
+      "geometry",
+      "labels"
+    ],
+    "repo": "weiyithu/SurroundOcc",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "voxformer",
+    "method": "VoxFormer",
+    "venue": "CVPR",
+    "year": 2023,
+    "paper": "https://arxiv.org/abs/2302.12251",
+    "task": "SSC",
+    "modality": "C",
+    "representation": "Sparse queries",
+    "problem": "Completing hidden geometry from visible surfaces",
+    "idea": "Start with visible occupied queries and propagate their features to masked voxels.",
+    "topics": [
+      "occlusion",
+      "cost"
+    ],
+    "repo": "NVlabs/VoxFormer",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "mono",
+    "method": "MonoScene",
+    "venue": "CVPR",
+    "year": 2022,
+    "paper": "https://arxiv.org/abs/2112.00726",
+    "task": "SSC",
+    "modality": "C",
+    "representation": "Voxels",
+    "problem": "3D reconstruction from one RGB image",
+    "idea": "Project image features along viewing rays and learn 3D context for completion.",
+    "topics": [
+      "geometry",
+      "occlusion"
+    ],
+    "repo": "astra-vision/MonoScene",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "lmsc",
+    "method": "LMSCNet",
+    "venue": "3DV",
+    "year": 2020,
+    "paper": "https://arxiv.org/abs/2008.10559",
+    "task": "SSC",
+    "modality": "L",
+    "representation": "Voxel grids",
+    "problem": "Multiscale completion from sparse LiDAR scans",
+    "idea": "Use a 2D backbone and lightweight 3D heads at several resolutions.",
+    "topics": [
+      "cost",
+      "geometry"
+    ],
+    "repo": "astra-vision/LMSCNet",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "bevformer",
+    "method": "BEVFormer",
+    "venue": "ECCV",
+    "year": 2022,
+    "paper": "https://arxiv.org/abs/2203.17270",
+    "task": "Baseline",
+    "modality": "C",
+    "representation": "BEV",
+    "problem": "Fusion of spatial and temporal camera information",
+    "idea": "Use spatial cross-attention and temporal self-attention on BEV queries.",
+    "topics": [
+      "time"
+    ],
+    "repo": "fundamentalvision/BEVFormer",
+    "status": "Related",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "evo",
+    "method": "EvoGauss",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2612.00716",
+    "task": "Forecast",
+    "modality": "C+L",
+    "representation": "Gaussians",
+    "problem": "Structural drift in future scenes",
+    "idea": "Evolve semantic Gaussians with local rigidity constraints while predicting ego motion.",
+    "topics": [
+      "time",
+      "fusion"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "flash",
+    "method": "FlashOcc",
+    "venue": "arXiv",
+    "year": 2023,
+    "paper": "https://arxiv.org/abs/2311.12058",
+    "task": "3D",
+    "modality": "C",
+    "representation": "BEV",
+    "problem": "Memory and computation overhead of 3D voxels",
+    "idea": "Perform convolutions in BEV and reshape channels into height bins.",
+    "topics": [
+      "cost"
+    ],
+    "repo": "Yzichen/FlashOCC",
+    "status": "Code",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "fb",
+    "method": "FB-OCC",
+    "venue": "Report",
+    "year": 2023,
+    "paper": "https://arxiv.org/abs/2307.01492",
+    "task": "3D",
+    "modality": "C",
+    "representation": "BEV + voxels",
+    "problem": "Adapting BEV perception to 3D occupancy prediction",
+    "idea": "Combine both projections with joint depth and semantic pretraining.",
+    "topics": [
+      "depth",
+      "geometry"
+    ],
+    "repo": "NVlabs/FB-BEV",
+    "status": "Code",
+    "updated": "2026-12-28"
+  }
+]
