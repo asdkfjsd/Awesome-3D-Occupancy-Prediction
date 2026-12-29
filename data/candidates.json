@@ -521,6 +521,11 @@
   ],
   [
     "arXiv",
+    "Driving on Registers, Reasoning on Risk: Risk-Aware Occupancy for Register-Based End-to-End Autonomous Driving",
+    "https://arxiv.org/abs/2609.21486"
+  ],
+  [
+    "arXiv",
     "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
     "https://arxiv.org/abs/2612.08574"
   ],
@@ -533,6 +538,11 @@
     "arXiv",
     "FALCON: FPGA-Accelerated Latency-Certifiable Occupancy Networks for Camera-Based Autonomous Driving",
     "https://arxiv.org/abs/2610.22143"
+  ],
+  [
+    "arXiv",
+    "FMOcc: TPV-Driven Flow Matching for 3D Occupancy Prediction with Selective State Space Model",
+    "https://arxiv.org/abs/2507.02250"
   ],
   [
     "arXiv",
@@ -603,6 +613,11 @@
     "arXiv",
     "RiskWorld: Risk-Aware World Modeling with Flow-Guided Occupancy Evolution for Selective Trajectory Planning in Automated Driving",
     "https://arxiv.org/abs/2609.18442"
+  ],
+  [
+    "arXiv",
+    "RoadOcc Learns When to Persist, Transport, or Refresh Memory for Roadside Occupancy Prediction",
+    "https://arxiv.org/abs/2609.27677"
   ],
   [
     "arXiv",

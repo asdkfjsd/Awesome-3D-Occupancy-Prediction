@@ -4,7 +4,7 @@
 
 GitHub Actions scans public metadata daily. These are keyword matches. A conference name in an arXiv comment is a lead only. Check the official venue, abstract, scope and repository before adding a paper.
 
-**130 candidates**
+**133 candidates**
 
 | Source | Title |
 |---|---|
@@ -112,9 +112,11 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | arXiv | [D2-OGM: Dual-Domain Occupancy Grid Mapping](https://arxiv.org/abs/2612.10783) |
 | arXiv | [Decision-FLIP: Pruning 3D Occupancy Models by Counting Flipped Voxel Decisions](https://arxiv.org/abs/2610.20917) |
 | arXiv | [Do Occupancy World Models Really Follow Actions?](https://arxiv.org/abs/2611.32029) |
+| arXiv | [Driving on Registers, Reasoning on Risk: Risk-Aware Occupancy for Register-Based End-to-End Autonomous Driving](https://arxiv.org/abs/2609.21486) |
 | arXiv | [Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV](https://arxiv.org/abs/2612.08574) |
 | arXiv | [Evidential- and Particle-Based Drivable Dynamic Occupancy Grid](https://arxiv.org/abs/2612.31585) |
 | arXiv | [FALCON: FPGA-Accelerated Latency-Certifiable Occupancy Networks for Camera-Based Autonomous Driving](https://arxiv.org/abs/2610.22143) |
+| arXiv | [FMOcc: TPV-Driven Flow Matching for 3D Occupancy Prediction with Selective State Space Model](https://arxiv.org/abs/2507.02250) |
 | arXiv | [Gap2Co: Learning Residual Collaboration Demand for Temporal 3D Semantic Occupancy Prediction](https://arxiv.org/abs/2611.35484) |
 | arXiv | [GeoTex: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting](https://arxiv.org/abs/2611.33693) |
 | arXiv | [GNFormer: Gaussian Neural Field Transformer for Efficient Camera-based Occupancy Prediction](https://arxiv.org/abs/2610.15522) |
@@ -129,6 +131,7 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | arXiv | [RayLift: Beyond Rank-One Lifting for 3D Occupancy Prediction](https://arxiv.org/abs/2612.26376) |
 | arXiv | [Rectifying Class-Agnostic Supervision for Open-Vocabulary 3D Occupancy Prediction](https://arxiv.org/abs/2612.30791) |
 | arXiv | [RiskWorld: Risk-Aware World Modeling with Flow-Guided Occupancy Evolution for Selective Trajectory Planning in Automated Driving](https://arxiv.org/abs/2609.18442) |
+| arXiv | [RoadOcc Learns When to Persist, Transport, or Refresh Memory for Roadside Occupancy Prediction](https://arxiv.org/abs/2609.27677) |
 | arXiv | [Seeing 3D Occupancy Through Scene-Adaptive Projection](https://arxiv.org/abs/2611.28629) |
 | arXiv | [Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention](https://arxiv.org/abs/2612.39658) |
 | arXiv | [ShoWorld: Shape-Faithful Multi-Hypothesis Occupancy World Model](https://arxiv.org/abs/2611.24457) |
