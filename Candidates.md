@@ -4,7 +4,7 @@
 
 GitHub Actions scans public metadata daily. These are keyword matches. A conference name in an arXiv comment is a lead only. Check the official venue, abstract, scope and repository before adding a paper.
 
-**133 candidates**
+**131 candidates**
 
 | Source | Title |
 |---|---|
@@ -52,11 +52,6 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | ICRA 2026 · DOI | [MemOcc: Hierarchical Memory for Indoor Continuous Occupancy Mapping](https://doi.org/10.1109/icra57385.2026.11696303) |
 | ICRA 2026 · DOI | [Vision-Based Panoptic Occupancy Prediction in Urban Environments](https://doi.org/10.1109/icra57385.2026.11697337) |
 | IROS 2026 · DOI | [Streaming Gaussian Encoding for 4D Panoptic Occupancy Tracking](https://doi.org/10.1109/iros61738.2026.11777244) |
-| NeurIPS 2026 | [AdaOcc: Adaptive 3D Occupancy Prediction for Embodied Tasks](https://neurips.cc/virtual/2026/poster/152734) |
-| NeurIPS 2026 | [Aligned Delta-Triplane Transformers as Occupancy World Models](https://neurips.cc/virtual/2026/poster/152382) |
-| NeurIPS 2026 | [Fast-Slow Evolutionary Occupancy Prediction via Controlled Dynamics](https://neurips.cc/virtual/2026/poster/156095) |
-| NeurIPS 2026 | [FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching](https://neurips.cc/virtual/2026/poster/149840) |
-| NeurIPS 2026 | [OccStress: Stress-Testing the 4D Occupancy Forecasting Chain](https://neurips.cc/virtual/2026/poster/139118) |
 | NeurIPS 2026 | [Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views](https://neurips.cc/virtual/2026/poster/149531) |
 | AAAI 2025 · DOI | [Achieving Speed-Accuracy Balance in Vision-based 3D Occupancy Prediction via Geometric-Semantic Disentanglement](https://doi.org/10.1609/aaai.v39i3.32358) |
 | AAAI 2025 · DOI | [Driving in the Occupancy World: Vision-Centric 4D Occupancy Forecasting and Planning via World Models for Autonomous Driving](https://doi.org/10.1609/aaai.v39i9.33010) |
@@ -109,18 +104,23 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | arXiv | [AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling](https://arxiv.org/abs/2612.01672) |
 | arXiv | [CGOcc: Learning Cross-Gaussian Dependencies for 3D Semantic Occupancy Prediction](https://arxiv.org/abs/2611.15692) |
 | arXiv | [CoopOcc: Cooperative 3D Semantic Occupancy Perception via Multi-Agent and Cross-Modal Fusion](https://arxiv.org/abs/2611.28710) |
+| arXiv | [CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204) |
 | arXiv | [D2-OGM: Dual-Domain Occupancy Grid Mapping](https://arxiv.org/abs/2612.10783) |
 | arXiv | [Decision-FLIP: Pruning 3D Occupancy Models by Counting Flipped Voxel Decisions](https://arxiv.org/abs/2610.20917) |
 | arXiv | [Do Occupancy World Models Really Follow Actions?](https://arxiv.org/abs/2611.32029) |
-| arXiv | [Driving on Registers, Reasoning on Risk: Risk-Aware Occupancy for Register-Based End-to-End Autonomous Driving](https://arxiv.org/abs/2609.21486) |
 | arXiv | [Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV](https://arxiv.org/abs/2612.08574) |
 | arXiv | [Evidential- and Particle-Based Drivable Dynamic Occupancy Grid](https://arxiv.org/abs/2612.31585) |
 | arXiv | [FALCON: FPGA-Accelerated Latency-Certifiable Occupancy Networks for Camera-Based Autonomous Driving](https://arxiv.org/abs/2610.22143) |
-| arXiv | [FMOcc: TPV-Driven Flow Matching for 3D Occupancy Prediction with Selective State Space Model](https://arxiv.org/abs/2507.02250) |
+| arXiv | [FM-Occ: Feature-Diverse Upsampling and Memory-Aware Decoding for 3D Occupancy Prediction](https://arxiv.org/abs/2610.29388) |
+| arXiv | [Foundation4D: Towards a unified perception and reconstruction model for autonomous vehicles](https://arxiv.org/abs/2610.30340) |
 | arXiv | [Gap2Co: Learning Residual Collaboration Demand for Temporal 3D Semantic Occupancy Prediction](https://arxiv.org/abs/2611.35484) |
+| arXiv | [GaussianMamba: Geometric and Relational State Space Scanning of 3D Gaussian Primitives](https://arxiv.org/abs/2611.22742) |
 | arXiv | [GeoTex: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting](https://arxiv.org/abs/2611.33693) |
 | arXiv | [GNFormer: Gaussian Neural Field Transformer for Efficient Camera-based Occupancy Prediction](https://arxiv.org/abs/2610.15522) |
 | arXiv | [Learning Spherical Occupancy Profiles for Multi-View 3D Reconstruction and Generation](https://arxiv.org/abs/2608.23206) |
+| arXiv | [LiNO: Lightweight Network for Occupancy Estimation](https://arxiv.org/abs/2611.18733) |
+| arXiv | [LO-World: Unified BEV Latent Modeling for Joint 4D Occupancy and LiDAR Forecasting](https://arxiv.org/abs/2611.11912) |
+| arXiv | [MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving](https://arxiv.org/abs/2611.32745) |
 | arXiv | [O3N: Omnidirectional Open-Vocabulary Occupancy Prediction](https://arxiv.org/abs/2603.12144) |
 | arXiv | [OccCopy: History-Anchored Token Copying for Occupancy World Models](https://arxiv.org/abs/2612.08146) |
 | arXiv | [Occupancy Network-Guided Autonomous Robotic Partial Nephrectomy](https://arxiv.org/abs/2609.16186) |
@@ -128,16 +128,14 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | arXiv | [OVM-Occ: Open-Vocabulary Monocular Occupancy Prediction via Geometry-Aware Vision-Language Distillation](https://arxiv.org/abs/2610.35312) |
 | arXiv | [Panoramic Multimodal Semantic Occupancy Prediction for Quadruped Robots](https://arxiv.org/abs/2603.13108) |
 | arXiv | [PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models](https://arxiv.org/abs/2611.37459) |
-| arXiv | [RayLift: Beyond Rank-One Lifting for 3D Occupancy Prediction](https://arxiv.org/abs/2612.26376) |
-| arXiv | [Rectifying Class-Agnostic Supervision for Open-Vocabulary 3D Occupancy Prediction](https://arxiv.org/abs/2612.30791) |
 | arXiv | [RiskWorld: Risk-Aware World Modeling with Flow-Guided Occupancy Evolution for Selective Trajectory Planning in Automated Driving](https://arxiv.org/abs/2609.18442) |
-| arXiv | [RoadOcc Learns When to Persist, Transport, or Refresh Memory for Roadside Occupancy Prediction](https://arxiv.org/abs/2609.27677) |
 | arXiv | [Seeing 3D Occupancy Through Scene-Adaptive Projection](https://arxiv.org/abs/2611.28629) |
 | arXiv | [Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention](https://arxiv.org/abs/2612.39658) |
 | arXiv | [ShoWorld: Shape-Faithful Multi-Hypothesis Occupancy World Model](https://arxiv.org/abs/2611.24457) |
-| arXiv | [STaR: Learning Radar Semantic Occupancy with Spatially Grounded Temporal Aggregation](https://arxiv.org/abs/2612.27906) |
 | arXiv | [STAROcc: Structural Semantic Attraction-Resistant Modeling for Indoor Open-Vocabulary Occupancy Prediction](https://arxiv.org/abs/2612.09356) |
+| arXiv | [UFMF: Radar-Guided Kinematic Priors for Real-Time 4D Occupancy Forecasting](https://arxiv.org/abs/2610.40947) |
 | arXiv | [UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving](https://arxiv.org/abs/2612.05416) |
 | arXiv | [VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling](https://arxiv.org/abs/2611.20507) |
 | arXiv | [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](https://arxiv.org/abs/2612.40194) |
+| arXiv | [Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching](https://arxiv.org/abs/2612.05187) |
 | arXiv | [Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occupancy Forecasting](https://arxiv.org/abs/2611.30573) |

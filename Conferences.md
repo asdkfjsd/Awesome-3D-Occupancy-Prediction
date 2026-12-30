@@ -2,9 +2,9 @@
 
 [Catalogue](README.md) · [Unreviewed candidates](Candidates.md)
 
-[AAAI 2027](#aaai-2027) · [ICLR 2027](#iclr-2027) · [CVPR 2026](#cvpr-2026) · [ECCV 2026](#eccv-2026) · [ICLR 2026](#iclr-2026) · [CVPR 2025](#cvpr-2025) · [ICCV 2025](#iccv-2025) · [ICLR 2025](#iclr-2025) · [NeurIPS 2025](#neurips-2025) · [AAAI 2024](#aaai-2024) · [CVPR 2024](#cvpr-2024) · [ECCV 2024](#eccv-2024) · [NeurIPS 2024](#neurips-2024) · [CVPR 2023](#cvpr-2023) · [ICCV 2023](#iccv-2023) · [CVPR 2022](#cvpr-2022) · [ECCV 2022](#eccv-2022)
+[AAAI 2027](#aaai-2027) · [ICLR 2027](#iclr-2027) · [ACRA 2026](#acra-2026) · [CVPR 2026](#cvpr-2026) · [ECCV 2026](#eccv-2026) · [ICLR 2026](#iclr-2026) · [NeurIPS 2026](#neurips-2026) · [CVPR 2025](#cvpr-2025) · [ICCV 2025](#iccv-2025) · [ICLR 2025](#iclr-2025) · [NeurIPS 2025](#neurips-2025) · [AAAI 2024](#aaai-2024) · [CVPR 2024](#cvpr-2024) · [ECCV 2024](#eccv-2024) · [NeurIPS 2024](#neurips-2024) · [CVPR 2023](#cvpr-2023) · [ICCV 2023](#iccv-2023) · [CVPR 2022](#cvpr-2022) · [ECCV 2022](#eccv-2022)
 
-The tables cover all tasks in this catalogue. Click the venue to check its evidence. AAAI 2027 entries use authors’ acceptance statements on arXiv pending the full proceedings. ICLR 2027 links point to the decision notes. We matched forum and decision IDs from [the decision export](https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions) and [the accepted-paper index](https://github.com/23whguo/iclr-2027-accepted-papers). Both reflect OpenReview data. Conditional offers and unconfirmed submissions are excluded.
+The tables cover all tasks in this catalogue. Click the venue to check its evidence. AAAI 2027 entries use author announcements or publication lists pending the full proceedings. ICLR 2027 links point to the decision notes. We matched forum and decision IDs from [the decision export](https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions) and [the accepted-paper index](https://github.com/23whguo/iclr-2027-accepted-papers). Both reflect OpenReview data. Conditional offers and unconfirmed submissions are excluded.
 
 The daily scan uses public metadata from arXiv, Crossref and conference programs. Coverage depends on when each source publishes its records. Missing papers can be submitted through a pull request.
 
@@ -12,9 +12,10 @@ The daily scan uses public metadata from arXiv, Crossref and conference programs
 
 | Method | Venue | Task | Problem | Key idea | Code |
 |---|---|---|---|---|---|
-| [CoWM-Forecast](https://arxiv.org/abs/2612.29959) | [AAAI 2027](https://arxiv.org/abs/2612.29959) | Occupancy forecasting and world models | Occluded and out-of-range regions in ego-only forecasts | Transmit compact token indices and propagate pose-aligned evidence from neighboring vehicles. | — |
-| [ObsOcc](https://arxiv.org/abs/2612.18211) | [AAAI 2027](https://arxiv.org/abs/2612.18211) | Indoor and embodied occupancy | Ambiguity between empty and unknown space | Model interactions along each ray and accumulate evidence in a streaming voxel map. | — |
-| [PaDO](https://arxiv.org/abs/2612.16394) | [AAAI 2027](https://arxiv.org/abs/2612.16394) | 3D occupancy prediction | Mismatch between object and voxel supervision | Update detection and occupancy queries together and feed their shared context back to images. | — |
+| [CoGS](https://liaex.github.io/publications/) | [AAAI 2027](https://github.com/kkkevin253/CoGS) | 3D occupancy prediction | Communication cost and limited supervision | Share 3D Gaussians for weakly supervised collaborative prediction (title only). | [Project](https://github.com/kkkevin253/CoGS) [![Stars](https://img.shields.io/github/stars/kkkevin253/CoGS?style=flat&label=%E2%98%85)](https://github.com/kkkevin253/CoGS/stargazers) |
+| [CoWM-Forecast](https://arxiv.org/abs/2612.29959) | [AAAI 2027](https://arxiv.org/abs/2612.29959) | Occupancy forecasting and world models | Occluded and out-of-range regions in ego-only forecasts | Transmit compact token indices and propagate pose-aligned evidence from neighboring vehicles. | [Project](https://github.com/hejliang5/CoWM-Forecast) [![Stars](https://img.shields.io/github/stars/hejliang5/CoWM-Forecast?style=flat&label=%E2%98%85)](https://github.com/hejliang5/CoWM-Forecast/stargazers) |
+| [ObsOcc](https://arxiv.org/abs/2612.18211) | [AAAI 2027](https://arxiv.org/abs/2612.18211) | Indoor and embodied occupancy | Ambiguity between empty and unknown space | Model interactions along each ray and accumulate evidence in a streaming voxel map. | [Code](https://github.com/lurrrt/ObsOcc) [![Stars](https://img.shields.io/github/stars/lurrrt/ObsOcc?style=flat&label=%E2%98%85)](https://github.com/lurrrt/ObsOcc/stargazers) |
+| [PaDO](https://arxiv.org/abs/2612.16394) | [AAAI 2027](https://arxiv.org/abs/2612.16394) | 3D occupancy prediction | Mismatch between object and voxel supervision | Update detection and occupancy queries together and feed their shared context back to images. | [Code](https://github.com/cvlab-uos/PaDO) [![Stars](https://img.shields.io/github/stars/cvlab-uos/PaDO?style=flat&label=%E2%98%85)](https://github.com/cvlab-uos/PaDO/stargazers) |
 | [RCGOcc](https://arxiv.org/abs/2612.21626) | [AAAI 2027](https://arxiv.org/abs/2612.21626) | 3D occupancy prediction | Uneven geometric detail and temporal misalignment | Split Gaussians by scale, compensate for motion and merge within each scale group. | — |
 | [StreamOcc (Wu)](https://arxiv.org/abs/2612.05243) | [AAAI 2027](https://arxiv.org/abs/2612.05243) | Occupancy forecasting and world models | Accumulated errors and fixed output timestamps | Fit a continuous Gaussian field over the forecast interval and query it at arbitrary times. | [Code](https://github.com/jupwalker/StreamOcc) [![Stars](https://img.shields.io/github/stars/jupwalker/StreamOcc?style=flat&label=%E2%98%85)](https://github.com/jupwalker/StreamOcc/stargazers) |
 
@@ -35,6 +36,12 @@ The daily scan uses public metadata from arXiv, Crossref and conference programs
 | [Sim2Occ](https://openreview.net/forum?id=a7NQGF5DNR) | [ICLR 2027](https://openreview.net/forum?id=a7NQGF5DNR&noteId=QRRVNSKPrY) | Indoor and embodied occupancy | Limited scale of supervised indoor data | Align rendered views with synthetic occupancy labels for pretraining and transfer. | — |
 | [VEOcc++](https://openreview.net/forum?id=tHkXsjjuqN) | [ICLR 2027](https://openreview.net/forum?id=tHkXsjjuqN&noteId=z3CJsGaIeP) | Indoor and embodied occupancy | Online updates and offline refinement of the same map | Maintain reliable voxel features online and reuse cached observations for global refinement. | — |
 | [VGGT-Occ](https://openreview.net/forum?id=hVrDl0zGtP) | [ICLR 2027](https://openreview.net/forum?id=hVrDl0zGtP&noteId=IzDTtLfeWP) | 3D occupancy prediction | Projection geometry lost during cross-camera aggregation | Guide deformable attention with camera geometry and refine coarse features through gated fusion. | — |
+
+## ACRA 2026
+
+| Method | Venue | Task | Problem | Key idea | Code |
+|---|---|---|---|---|---|
+| [STaR](https://arxiv.org/abs/2612.27906) | [ACRA 2026](https://arxiv.org/abs/2612.27906) | 3D occupancy prediction | Incomplete surfaces in sparse radar observations | Align radar history to ego motion, update it with a learned gate and optionally incorporate camera semantics. | — |
 
 ## CVPR 2026
 
@@ -62,6 +69,16 @@ The daily scan uses public metadata from arXiv, Crossref and conference programs
 | [OccDriver](https://iclr.cc/virtual/2026/poster/10008686) | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10008686) | Occupancy compression and downstream uses | Behavioral uncertainty in trajectory planning | Predict occupancy flow for candidate trajectories and refine each plan using future interactions. | — |
 | [PG-Occ](https://arxiv.org/abs/2510.04759) | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10007596) | 3D occupancy prediction | Small objects in sparse open-vocabulary scenes | Densify Gaussians progressively and sample features according to their shape. | [Code](https://github.com/yanchi-3dv/PG-Occ) [![Stars](https://img.shields.io/github/stars/yanchi-3dv/PG-Occ?style=flat&label=%E2%98%85)](https://github.com/yanchi-3dv/PG-Occ/stargazers) |
 | [S2GO](https://iclr.cc/virtual/2026/poster/10006487) | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10006487) | 3D occupancy prediction | Dense representations slow temporal updates | Stream compact queries between frames and decode them into semantic Gaussians. | — |
+
+## NeurIPS 2026
+
+| Method | Venue | Task | Problem | Key idea | Code |
+|---|---|---|---|---|---|
+| [AdaOcc](https://openreview.net/forum?id=QlTrxoZXUR) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/152734) | Indoor and embodied occupancy | Variable sensor setups and compute budgets | Adapt geometry encoding to available observations and vary query count and decoder depth. | [Code](https://github.com/wangjl-nb/AdaOcc) [![Stars](https://img.shields.io/github/stars/wangjl-nb/AdaOcc?style=flat&label=%E2%98%85)](https://github.com/wangjl-nb/AdaOcc/stargazers) |
+| [ADTT](https://openreview.net/forum?id=TVtLbFPjtb) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/152382) | Occupancy forecasting and world models | Redundant prediction of unchanged regions | Align triplanes with ego motion, predict residual changes and add them to the aligned prior. | [Partial](https://github.com/kyoran/ADTT) [![Stars](https://img.shields.io/github/stars/kyoran/ADTT?style=flat&label=%E2%98%85)](https://github.com/kyoran/ADTT/stargazers) |
+| [EvoOcc](https://openreview.net/forum?id=0PrltFkr6P) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/156095) | 3D occupancy prediction | Different latencies of fast and accurate predictors | Update ego and scene states separately as asynchronous occupancy predictions arrive. | — |
+| [FreeOcc (Zhang)](https://arxiv.org/abs/2611.08128) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/149840) | Occupancy forecasting and world models | Cost of separating ego motion from scene dynamics | Remove planned ego motion geometrically and solve residual flow only in uncertain regions. | [Project](https://github.com/realkris10240/FreeOcc) [![Stars](https://img.shields.io/github/stars/realkris10240/FreeOcc?style=flat&label=%E2%98%85)](https://github.com/realkris10240/FreeOcc/stargazers) |
+| [OccStress](https://openreview.net/forum?id=k1vpGWtKyd) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139118) | Occupancy forecasting and world models | Propagation of temporal errors through forecasting | Inject corruptions at controlled times and evaluate perception errors separately from forecasting sensitivity. | [Code](https://github.com/InSAI-Lab/OccStress) [![Stars](https://img.shields.io/github/stars/InSAI-Lab/OccStress?style=flat&label=%E2%98%85)](https://github.com/InSAI-Lab/OccStress/stargazers) |
 
 ## CVPR 2025
 

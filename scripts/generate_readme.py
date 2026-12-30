@@ -63,10 +63,14 @@ def validate(papers, results):
         require(p["task"] in TASKS and 1990 <= p["year"] <= 2100, key)
         require(p["topics"] and set(p["topics"]) <= TOPICS.keys(), key)
         require(len(set(p["topics"])) == len(p["topics"]), key)
-        require(p["status"] in {"Project", "Code", "Related", "Unverified"}, key)
+        require(p["status"] in {"Project", "Code", "Related", "Partial", "Demo", "Unverified"}, key)
         require((p["status"] == "Unverified") == (p["repo"] is None), key)
         if p["repo"]:
             require(re.fullmatch(r"[\w.-]+/[\w.-]+", p["repo"]), key)
+        if p.get("branch"):
+            require(p["repo"] and re.fullmatch(r"[\w.-]+", p["branch"]), key)
+        if p.get("first_listed"):
+            require(date.fromisoformat(p["first_listed"]) <= date.fromisoformat(p["updated"]), key)
         date.fromisoformat(p["updated"])
     seen = set()
     for r in results:
@@ -102,7 +106,8 @@ def code(p):
     repo = p["repo"]
     if not repo:
         return "—"
-    return (f"[{p['status']}](https://github.com/{repo}) "
+    branch = "/tree/" + p["branch"] if p.get("branch") else ""
+    return (f"[{p['status']}](https://github.com/{repo}{branch}) "
             f"[![Stars](https://img.shields.io/github/stars/{repo}?style=flat&label=%E2%98%85)]"
             f"(https://github.com/{repo}/stargazers)")
 
@@ -123,8 +128,8 @@ def overview(papers, results):
     new = [p for p in papers if p["updated"] == latest]
     implementations = sum(p["status"] == "Code" for p in papers)
     out = ["# Awesome 3D Occupancy Prediction",
-           "A problem-oriented reading list for autonomous driving. Each method links to the paper. "
-           "The problem column condenses its abstract, and the next column explains the proposed solution.",
+           "A problem-oriented reading list for autonomous driving. Method names link to papers or author records. "
+           "The problem column condenses each abstract. Title-only records are marked explicitly.",
            f"**{len(papers)} papers** · **{implementations} entries with code** · **{len(results)} benchmark configurations**",
            "[Conference tracker](Conferences.md) · [Candidates](Candidates.md) · "
            "[By research problem](Research_Problems.md) · [Leaderboard](Leaderboard.md) · "
@@ -135,7 +140,12 @@ def overview(papers, results):
            "**Inputs** · C = camera, L = LiDAR, R = radar, Occ = occupancy history. "
            "Inputs refer to inference. LiDAR supervision alone does not imply fusion at inference.",
            "**Links** · Code = public implementation, Project = project page only, "
+           "Partial = some model components available, Demo = replay or visualization only, "
            "Related = related code or baseline, — = no verified public repository. Stars update via Shields.io."]
+    recent = sorted((p for p in new if p.get("first_listed")), key=lambda p: p["first_listed"], reverse=True)
+    if recent:
+        out[5] = f"**{latest}** · {len(new)} entries added or revised. New arXiv listings this round include " + ", ".join(
+            f"{link(p)} ({p['first_listed']})" for p in recent) + "."
     groups = {}
     highlights = []
     for conf in ("AAAI", "ICLR"):
@@ -182,7 +192,7 @@ def latest_year(papers):
 def conferences(papers):
     out = ["# Conference tracker", "[Catalogue](README.md) · [Unreviewed candidates](Candidates.md)",
            "The tables cover all tasks in this catalogue. Click the venue to check its evidence. "
-           "AAAI 2027 entries use authors’ acceptance statements on arXiv pending the full proceedings. "
+           "AAAI 2027 entries use author announcements or publication lists pending the full proceedings. "
            "ICLR 2027 links point to the decision notes. We matched forum and decision IDs from "
            "[the decision export](https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions) "
            "and [the accepted-paper index](https://github.com/23whguo/iclr-2027-accepted-papers). "
@@ -191,7 +201,7 @@ def conferences(papers):
            "Coverage depends on when each source publishes its records. Missing papers can be submitted through a pull request."]
     groups = defaultdict(list)
     for p in papers:
-        if p["venue"] in PRIORITY and not p["venue"].startswith("IEEE ") and p["venue"] != "IJCV":
+        if p["venue"] in {*PRIORITY, "ACRA"} and not p["venue"].startswith("IEEE ") and p["venue"] != "IJCV":
             groups[p["year"], p["venue"]].append(p)
     keys = sorted(groups, key=lambda k: (-k[0], k[1]))
     out.insert(2, " · ".join(f"[{v} {y}](#{v.lower()}-{y})" for y, v in keys))
@@ -238,7 +248,9 @@ def leaderboard(results):
                       r["device"], f"[{r['location']}]({r['source']})") for r in rows])])
     out.extend(["## Reading the results",
         "- DAOcc uses separate runs for its visible-mask mIoU and its no-mask RayIoU. The FPS here uses the PyTorch configuration.\n"
-        "- StreamOcc reports a no-mask RayIoU table. Its training mask for that row is unclear.\n"
+        "- StreamOcc (Moon) reports a no-mask RayIoU table. Its training mask for that row is unclear.\n"
+        "- RayLift reports its masked mIoU in Table 7. Its no-mask RayIoU and mIoU come from Table 1.\n"
+        "- FMC + HRW scores are zero-shot, class-agnostic supervision results. The visibility mask for training is unconfirmed.\n"
         "- QueryOcc uses the input resolution from the supplement and model configuration. QueryOcc+ adds LiDAR supervision and feature distillation during training.\n"
         "- The PreWorld scores measure current occupancy. Future forecasting needs a separate evaluation horizon.\n"
         "- COTR retraining and BEVFormer and RenderOcc re-evaluations link to the papers that reported those specific numbers."])

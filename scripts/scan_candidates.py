@@ -57,14 +57,20 @@ def fetch(addr):
             time.sleep(5)
 
 
-def arxiv(raw):
+def arxiv(raw, *, search_abstract=False):
     root = ET.fromstring(raw)
     if not root.tag.endswith("}feed"):
         raise ValueError("invalid Atom response")
     for entry in root.findall("{*}entry"):
         title = entry.findtext("{*}title", "")
         arx = re.search(r"/abs/(\d{4}\.\d{4,5})", entry.findtext("{*}id", ""))
-        if not arx or not relevant(title):
+        summary = entry.findtext("{*}summary", "")
+        abstract_hit = (search_abstract and not EXCLUDE.search(title)
+                        and re.search(r"semantic occupancy|occupancy forecasting|\bOcc3D\b", summary, re.I)
+                        and re.search(r"autonomous driving|nuScenes|SemanticKITTI|Occ3D|roadside", summary, re.I))
+        if not arx or not (relevant(title) or abstract_hit):
+            continue
+        if re.search(r"discounted state occupancy|occupancy measure", summary, re.I):
             continue
         note = entry.findtext("{*}comment", "")
         hit = re.search(r"\b(AAAI|ICLR|NeurIPS|ICML|CVPR|ICCV|ECCV|IJCAI)[ '\-’]*(?:20)?(2\d)\b", note, re.I)
@@ -120,6 +126,10 @@ def sources(today):
             yield f"{venue} {year}", addr, lambda b, v=venue, y=year: conference(v, y, b)
     query["search_query"] = '(abs:occupancy OR abs:"scene completion") AND (co:AAAI OR co:ICLR)'
     yield "arXiv venue mentions", "https://export.arxiv.org/api/query?" + url.urlencode(query), arxiv
+    # World models can predict occupancy without mentioning it in the title.
+    query = dict(search_query='abs:"semantic occupancy" OR abs:"occupancy forecasting" OR abs:"Occ3D"',
+                 sortBy="submittedDate", sortOrder="descending", max_results=40)
+    yield "arXiv abstracts", "https://export.arxiv.org/api/query?" + url.urlencode(query), lambda b: arxiv(b, search_abstract=True)
     for prefix in ("10.1609", "10.1109", "10.24963"):
         for term in ("occupancy", "scene completion"):
             query = {"filter": f"prefix:{prefix},from-pub-date:{today.year-1}-01-01",
@@ -178,6 +188,8 @@ def main():
                 print("Source unavailable", name, type(exc).__name__)
             if name.startswith("Crossref"):
                 time.sleep(1)
+            if name == "arXiv venue mentions":
+                time.sleep(3)
         if not ok:
             raise SystemExit("No working feeds with matches. Kept the prior queue.")
     write_queue(rows, read("papers"), read("dismissed"))

@@ -864,9 +864,9 @@
       "instances",
       "geometry"
     ],
-    "repo": null,
-    "status": "Unverified",
-    "updated": "2026-12-28",
+    "repo": "cvlab-uos/PaDO",
+    "status": "Code",
+    "updated": "2026-12-30",
     "title": "PaDO: Bridging Sparse Detection and Dense Occupancy for 3D Panoptic Driving Scene Understanding"
   },
   {
@@ -929,9 +929,9 @@
       "occlusion",
       "cooperation"
     ],
-    "repo": null,
-    "status": "Unverified",
-    "updated": "2026-12-28",
+    "repo": "hejliang5/CoWM-Forecast",
+    "status": "Project",
+    "updated": "2026-12-30",
     "title": "CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting"
   },
   {
@@ -951,9 +951,9 @@
       "geometry",
       "time"
     ],
-    "repo": null,
-    "status": "Unverified",
-    "updated": "2026-12-28",
+    "repo": "lurrrt/ObsOcc",
+    "status": "Code",
+    "updated": "2026-12-30",
     "title": "ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes"
   },
   {
@@ -1313,5 +1313,325 @@
     "status": "Code",
     "updated": "2026-12-28",
     "title": "DynamicCity: Large-Scale 4D Occupancy Generation from Dynamic Scenes"
+  },
+  {
+    "id": "nsocc",
+    "method": "NS-Occ",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2612.44764",
+    "title": "Normal-Guided Seeding and Selective Gaussian Mapping for Training-Free Open-Vocabulary 3D Occupancy Prediction",
+    "task": "Embodied",
+    "modality": "RGB-D",
+    "representation": "Gaussians",
+    "problem": "Missing interiors and false occupancy in narrow gaps",
+    "idea": "Seed interior Gaussians along surface normals and require stronger geometric evidence for ambiguous voxels.",
+    "topics": [
+      "geometry",
+      "vocab",
+      "cost"
+    ],
+    "repo": "encounter7777/NS-Occ",
+    "status": "Code",
+    "updated": "2026-12-30",
+    "first_listed": "2026-12-29"
+  },
+  {
+    "id": "omninwmfast",
+    "method": "OmniNWM-fast",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2612.46525",
+    "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
+    "task": "Related",
+    "modality": "Front camera + ego trajectory",
+    "representation": "4D Gaussians",
+    "problem": "Scene evolution tied to a single viewpoint",
+    "idea": "Separate scene time from viewing pose and use aligned history to predict front-view occupancy and LiDAR returns.",
+    "topics": [
+      "time",
+      "geometry",
+      "cost"
+    ],
+    "repo": "Ma-Zhuang/OmniNWM",
+    "status": "Demo",
+    "updated": "2026-12-30",
+    "branch": "fast",
+    "first_listed": "2026-12-30"
+  },
+  {
+    "id": "cogs",
+    "method": "CoGS",
+    "venue": "AAAI",
+    "year": 2027,
+    "paper": "https://liaex.github.io/publications/",
+    "title": "CoGS: Weakly Supervised Collaborative Semantic Occupancy Prediction with Communication-Efficient 3D Gaussian Sharing",
+    "task": "3D",
+    "modality": "Multi-agent",
+    "representation": "3D Gaussians",
+    "problem": "Communication cost and limited supervision",
+    "idea": "Share 3D Gaussians for weakly supervised collaborative prediction (title only).",
+    "topics": [
+      "cooperation",
+      "cost",
+      "labels"
+    ],
+    "repo": "kkkevin253/CoGS",
+    "status": "Project",
+    "updated": "2026-12-30",
+    "evidence": "https://github.com/kkkevin253/CoGS"
+  },
+  {
+    "id": "fmocc",
+    "method": "FMOcc",
+    "venue": "IEEE TCSVT",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2507.02250",
+    "title": "FMOcc: TPV-Driven Flow Matching for 3D Occupancy Prediction with Selective State Space Model",
+    "task": "3D",
+    "modality": "C",
+    "representation": "TPV",
+    "problem": "Occluded and distant regions with few input frames",
+    "idea": "Recover missing features by flow matching and selectively filter triplane features to limit interference from empty space.",
+    "topics": [
+      "occlusion",
+      "geometry",
+      "time"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-30",
+    "evidence": "https://doi.org/10.1109/TCSVT.2026.3767678"
+  },
+  {
+    "id": "star-radar",
+    "method": "STaR",
+    "venue": "ACRA",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2612.27906",
+    "title": "STaR: Learning Radar Semantic Occupancy with Spatially Grounded Temporal Aggregation",
+    "task": "3D",
+    "modality": "R or C+R",
+    "representation": "BEV",
+    "problem": "Incomplete surfaces in sparse radar observations",
+    "idea": "Align radar history to ego motion, update it with a learned gate and optionally incorporate camera semantics.",
+    "topics": [
+      "fusion",
+      "time",
+      "geometry"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-30",
+    "evidence": "https://arxiv.org/abs/2612.27906"
+  },
+  {
+    "id": "roadocc",
+    "method": "RoadOcc",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2609.27677",
+    "title": "RoadOcc Learns When to Persist, Transport, or Refresh Memory for Roadside Occupancy Prediction",
+    "task": "3D",
+    "modality": "Roadside C",
+    "representation": "Voxels",
+    "problem": "Motion-aligned history can lack matching semantics",
+    "idea": "Use same-class evidence to choose fixed history, motion-aligned history or fresh image features at each voxel.",
+    "topics": [
+      "time",
+      "instances"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-30"
+  },
+  {
+    "id": "spotocc",
+    "method": "SPOT-Occ",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2602.04240",
+    "title": "SPOT-Occ: Sparse Prototype-guided Transformer for Camera-based 3D Occupancy Prediction",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Sparse voxels",
+    "problem": "Cost of dense attention over irregular sparse voxels",
+    "idea": "Select salient prototypes for each query and supervise their associations with masks during training.",
+    "topics": [
+      "cost",
+      "geometry"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-30"
+  },
+  {
+    "id": "raylift",
+    "method": "RayLift",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2612.26376",
+    "title": "RayLift: Beyond Rank-One Lifting for 3D Occupancy Prediction",
+    "task": "3D",
+    "modality": "C",
+    "representation": "Ray features + voxels",
+    "problem": "Rank-one lifting blurs class distinctions along a ray",
+    "idea": "Mix multiple feature heads at each depth using geometry-conditioned optimal transport before voxel aggregation.",
+    "topics": [
+      "depth",
+      "occlusion",
+      "bleeding"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-30"
+  },
+  {
+    "id": "fmc-hrw",
+    "method": "FMC + HRW",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2612.30791",
+    "title": "Rectifying Class-Agnostic Supervision for Open-Vocabulary 3D Occupancy Prediction",
+    "task": "3D",
+    "modality": "C or C+L",
+    "representation": "Voxel targets",
+    "problem": "Motion ghosting and rare feature imbalance",
+    "idea": "Compensate for motion between LiDAR sweeps and upweight rare features using hierarchical prototypes.",
+    "topics": [
+      "vocab",
+      "labels",
+      "time",
+      "imbalance"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-30"
+  },
+  {
+    "id": "rrdrive",
+    "method": "RRDrive (RiskOcc)",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2609.21486",
+    "title": "Driving on Registers, Reasoning on Risk: Risk-Aware Occupancy for Register-Based End-to-End Autonomous Driving",
+    "task": "Related",
+    "modality": "C",
+    "representation": "2D risk map",
+    "problem": "Compact scene registers lose trajectory-selection cues",
+    "idea": "Encode risk as tokens for candidate generation and sample the risk map along each trajectory for ranking.",
+    "topics": [
+      "geometry",
+      "instances"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-30"
+  },
+  {
+    "id": "freeocc-flow",
+    "method": "FreeOcc (Zhang)",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2611.08128",
+    "title": "FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching",
+    "task": "Forecast",
+    "modality": "L + ego trajectory",
+    "representation": "4D voxels",
+    "problem": "Cost of separating ego motion from scene dynamics",
+    "idea": "Remove planned ego motion geometrically and solve residual flow only in uncertain regions.",
+    "topics": [
+      "time",
+      "cost"
+    ],
+    "repo": "realkris10240/FreeOcc",
+    "status": "Project",
+    "updated": "2026-12-30",
+    "evidence": "https://neurips.cc/virtual/2026/poster/149840"
+  },
+  {
+    "id": "adtt",
+    "method": "ADTT",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "paper": "https://openreview.net/forum?id=TVtLbFPjtb",
+    "title": "Aligned Delta-Triplane Transformers as Occupancy World Models",
+    "task": "Forecast",
+    "modality": "Occ + ego trajectory",
+    "representation": "Triplanes",
+    "problem": "Redundant prediction of unchanged regions",
+    "idea": "Align triplanes with ego motion, predict residual changes and add them to the aligned prior.",
+    "topics": [
+      "time",
+      "cost"
+    ],
+    "repo": "kyoran/ADTT",
+    "status": "Partial",
+    "updated": "2026-12-30",
+    "evidence": "https://neurips.cc/virtual/2026/poster/152382"
+  },
+  {
+    "id": "evoocc",
+    "method": "EvoOcc",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "paper": "https://openreview.net/forum?id=0PrltFkr6P",
+    "title": "Fast-Slow Evolutionary Occupancy Prediction via Controlled Dynamics",
+    "task": "3D",
+    "modality": "Paired OCC outputs",
+    "representation": "Continuous dynamics",
+    "problem": "Different latencies of fast and accurate predictors",
+    "idea": "Update ego and scene states separately as asynchronous occupancy predictions arrive.",
+    "topics": [
+      "cost",
+      "time"
+    ],
+    "repo": null,
+    "status": "Unverified",
+    "updated": "2026-12-30",
+    "evidence": "https://neurips.cc/virtual/2026/poster/156095"
+  },
+  {
+    "id": "adaocc",
+    "method": "AdaOcc",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "paper": "https://openreview.net/forum?id=QlTrxoZXUR",
+    "title": "AdaOcc: Adaptive 3D Occupancy Prediction for Embodied Tasks",
+    "task": "Embodied",
+    "modality": "RGB + depth or LiDAR",
+    "representation": "Sparse points",
+    "problem": "Variable sensor setups and compute budgets",
+    "idea": "Adapt geometry encoding to available observations and vary query count and decoder depth.",
+    "topics": [
+      "geometry",
+      "generalization",
+      "cost"
+    ],
+    "repo": "wangjl-nb/AdaOcc",
+    "status": "Code",
+    "updated": "2026-12-30",
+    "evidence": "https://neurips.cc/virtual/2026/poster/152734"
+  },
+  {
+    "id": "occstress",
+    "method": "OccStress",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "paper": "https://openreview.net/forum?id=k1vpGWtKyd",
+    "title": "OccStress: Stress-Testing the 4D Occupancy Forecasting Chain",
+    "task": "Forecast",
+    "modality": "Sensors or Occ",
+    "representation": "Corrupted sequences",
+    "problem": "Propagation of temporal errors through forecasting",
+    "idea": "Inject corruptions at controlled times and evaluate perception errors separately from forecasting sensitivity.",
+    "topics": [
+      "time",
+      "generalization"
+    ],
+    "repo": "InSAI-Lab/OccStress",
+    "status": "Code",
+    "updated": "2026-12-30",
+    "evidence": "https://neurips.cc/virtual/2026/poster/139118"
   }
 ]

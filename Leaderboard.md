@@ -15,8 +15,10 @@ Within each group, rows with RayIoU are sorted by RayIoU. Rows reporting only mI
 | Configuration | Backbone | Image H×W | mIoU | RayIoU | FPS | Hardware | Source |
 |---|---|---|---|---|---|---|---|
 | ALOcc-3D | Intern-T | 256×704 | 40 | 45.9 | 5.9 | RTX 4090 | [Table 2](https://arxiv.org/html/2411.07725) |
+| RayLift | ResNet-50 | 256×704 | 39.2 | 45.4 | 5.2 | A100 | [Table 1](https://arxiv.org/html/2612.26376v1#S4.T1) |
 | ALOcc-2D | Intern-T | 256×704 | 39.1 | 44.9 | 8.8 | RTX 4090 | [Table 2](https://arxiv.org/html/2411.07725) |
 | ALOcc-3D | ResNet-50 | 256×704 | 38 | 43.7 | 6.0 | RTX 4090 | [Table 2](https://arxiv.org/html/2411.07725) |
+| FMOcc (2F, 24ep) | ResNet-50 | 256×704 | 39.8 | 43.1 | — | — | [Table I](https://arxiv.org/html/2507.02250v2#S3.T1) |
 | ALOcc-2D | ResNet-50 | 256×704 | 37.4 | 43 | 8.2 | RTX 4090 | [Table 2](https://arxiv.org/html/2411.07725) |
 | ALOcc-2D-mini | Intern-T | 256×704 | 35.9 | 42.4 | 16.6 | RTX 4090 | [Table 2](https://arxiv.org/html/2411.07725) |
 | STCOcc (16F) | ResNet-50 | 512×1408 | — | 42.1 | — | — | [Table 1](https://openaccess.thecvf.com/content/CVPR2025/papers/Liao_STCOcc_Sparse_Spatial-Temporal_Cascade_Renovation_for_3D_Occupancy_and_Scene_CVPR_2025_paper.pdf) |
@@ -35,7 +37,9 @@ Within each group, rows with RayIoU are sorted by RayIoU. Rows reporting only mI
 
 | Configuration | Backbone | Image H×W | mIoU | RayIoU | FPS | Hardware | Source |
 |---|---|---|---|---|---|---|---|
+| FMOcc (2F, 24ep) | ResNet-50 | 256×704 | 47.9 | 46.5 | — | — | [Table I](https://arxiv.org/html/2507.02250v2#S3.T1) |
 | BEVFormer 4F · SparseOcc eval | ResNet-101 | 900×1600 | 39.2 | 32.4 | — | — | [Table 1](https://arxiv.org/pdf/2312.17118) |
+| RayLift | ResNet-50 | 256×704 | 46.2 | — | 5.2 | A100 | [Table 7](https://arxiv.org/html/2612.26376v1#A4.T7) |
 | Dr.Occ + COTR | ResNet-50 | 256×704 | 44.1 | — | — | — | [Table 1](https://arxiv.org/abs/2603.01007) |
 | StreamOcc (Moon) · visible mask | ResNet-50 | 256×704 | 41.9 | — | — | — | [Table 1](https://arxiv.org/abs/2503.22087) |
 
@@ -97,10 +101,25 @@ Within each group, rows with RayIoU are sorted by RayIoU. Rows reporting only mI
 | ShelfOcc + CVT-Occ | ResNet-50 | 256×704 | 19.21 | 18.28 | — | — | [Tables 1, 2](https://openaccess.thecvf.com/content/CVPR2026/papers/Boeder_ShelfOcc_Native_3D_Supervision_beyond_LiDAR_for_Vision-Based_Occupancy_Estimation_CVPR_2026_paper.pdf) |
 | ShelfOcc + COTR | ResNet-50 | 256×704 | 18.65 | 17.24 | — | — | [Tables 1, 2](https://openaccess.thecvf.com/content/CVPR2026/papers/Boeder_ShelfOcc_Native_3D_Supervision_beyond_LiDAR_for_Vision-Based_Occupancy_Estimation_CVPR_2026_paper.pdf) |
 
+## Occ3D-nuScenes val · 15 classes · C · Train mask ?
+
+| Configuration | Backbone | Image H×W | mIoU | RayIoU | FPS | Hardware | Source |
+|---|---|---|---|---|---|---|---|
+| FMC + HRW · TPVFormer | ResNet-50 | 256×704 | 19.1 | — | 7.15 | RTX 4090 | [Table 1](https://arxiv.org/html/2612.30791v1#S3.T1) |
+
+## Occ3D-nuScenes val · 15 classes · C+L · Train mask ?
+
+| Configuration | Backbone | Image H×W | mIoU | RayIoU | FPS | Hardware | Source |
+|---|---|---|---|---|---|---|---|
+| FMC + HRW · DAOcc | ResNet-50 | 256×704 | 28.78 | — | 11.24 | RTX 4090 | [Table 1](https://arxiv.org/html/2612.30791v1#S3.T1) |
+| FMC + HRW · ALOcc-3D | ResNet-50 | 256×704 | 24.93 | — | 4.16 | RTX 4090 | [Table 1](https://arxiv.org/html/2612.30791v1#S3.T1) |
+
 ## Reading the results
 
 - DAOcc uses separate runs for its visible-mask mIoU and its no-mask RayIoU. The FPS here uses the PyTorch configuration.
-- StreamOcc reports a no-mask RayIoU table. Its training mask for that row is unclear.
+- StreamOcc (Moon) reports a no-mask RayIoU table. Its training mask for that row is unclear.
+- RayLift reports its masked mIoU in Table 7. Its no-mask RayIoU and mIoU come from Table 1.
+- FMC + HRW scores are zero-shot, class-agnostic supervision results. The visibility mask for training is unconfirmed.
 - QueryOcc uses the input resolution from the supplement and model configuration. QueryOcc+ adds LiDAR supervision and feature distillation during training.
 - The PreWorld scores measure current occupancy. Future forecasting needs a separate evaluation horizon.
 - COTR retraining and BEVFormer and RenderOcc re-evaluations link to the papers that reported those specific numbers.
