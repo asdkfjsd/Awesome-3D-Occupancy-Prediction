@@ -4,7 +4,7 @@
 
 GitHub Actions scans public metadata daily. These are keyword matches. A conference name in an arXiv comment is a lead only. Check the official venue, abstract, scope and repository before adding a paper.
 
-**131 candidates**
+**133 candidates**
 
 | Source | Title |
 |---|---|
@@ -117,6 +117,7 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | arXiv | [GaussianMamba: Geometric and Relational State Space Scanning of 3D Gaussian Primitives](https://arxiv.org/abs/2611.22742) |
 | arXiv | [GeoTex: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting](https://arxiv.org/abs/2611.33693) |
 | arXiv | [GNFormer: Gaussian Neural Field Transformer for Efficient Camera-based Occupancy Prediction](https://arxiv.org/abs/2610.15522) |
+| arXiv | [GraphWorld: Motion-Attributed Relational Graphs for 4D Occupancy Forecasting](https://arxiv.org/abs/2612.48192) |
 | arXiv | [Learning Spherical Occupancy Profiles for Multi-View 3D Reconstruction and Generation](https://arxiv.org/abs/2608.23206) |
 | arXiv | [LiNO: Lightweight Network for Occupancy Estimation](https://arxiv.org/abs/2611.18733) |
 | arXiv | [LO-World: Unified BEV Latent Modeling for Joint 4D Occupancy and LiDAR Forecasting](https://arxiv.org/abs/2611.11912) |
@@ -128,6 +129,7 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | arXiv | [OVM-Occ: Open-Vocabulary Monocular Occupancy Prediction via Geometry-Aware Vision-Language Distillation](https://arxiv.org/abs/2610.35312) |
 | arXiv | [Panoramic Multimodal Semantic Occupancy Prediction for Quadruped Robots](https://arxiv.org/abs/2603.13108) |
 | arXiv | [PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models](https://arxiv.org/abs/2611.37459) |
+| arXiv | [Rethinking 4D Occupancy Forecasting as Structured Scene Evolution](https://arxiv.org/abs/2612.47956) |
 | arXiv | [RiskWorld: Risk-Aware World Modeling with Flow-Guided Occupancy Evolution for Selective Trajectory Planning in Automated Driving](https://arxiv.org/abs/2609.18442) |
 | arXiv | [Seeing 3D Occupancy Through Scene-Adaptive Projection](https://arxiv.org/abs/2611.28629) |
 | arXiv | [Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention](https://arxiv.org/abs/2612.39658) |

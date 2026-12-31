@@ -546,6 +546,11 @@
   ],
   [
     "arXiv",
+    "GraphWorld: Motion-Attributed Relational Graphs for 4D Occupancy Forecasting",
+    "https://arxiv.org/abs/2612.48192"
+  ],
+  [
+    "arXiv",
     "Learning Spherical Occupancy Profiles for Multi-View 3D Reconstruction and Generation",
     "https://arxiv.org/abs/2608.23206"
   ],
@@ -598,6 +603,11 @@
     "arXiv",
     "PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models",
     "https://arxiv.org/abs/2611.37459"
+  ],
+  [
+    "arXiv",
+    "Rethinking 4D Occupancy Forecasting as Structured Scene Evolution",
+    "https://arxiv.org/abs/2612.47956"
   ],
   [
     "arXiv",
