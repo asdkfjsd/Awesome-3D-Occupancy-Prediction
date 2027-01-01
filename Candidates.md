@@ -4,7 +4,7 @@
 
 GitHub Actions scans public metadata daily. These are keyword matches. A conference name in an arXiv comment is a lead only. Check the official venue, abstract, scope and repository before adding a paper.
 
-**133 candidates**
+**142 candidates**
 
 | Source | Title |
 |---|---|
@@ -23,6 +23,8 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | AAAI 2026 · DOI | [Unleashing Semantic and Geometric Priors for 3D Scene Completion](https://doi.org/10.1609/aaai.v40i4.37294) |
 | AAAI 2026 · DOI | [Vision-Only Gaussian Splatting for Collaborative Semantic Occupancy Prediction](https://doi.org/10.1609/aaai.v40i4.37269) |
 | CVPR 2026 · DOI | [Adaptive Serialized Transformers for Monocular Semantic Scene Completion from Indoor Environments](https://doi.org/10.1109/cvpr54509.2026.03185) |
+| CVPR 2026 · DOI | [An Instance-Centric Panoptic Occupancy Prediction Benchmark for Autonomous Driving](https://doi.org/10.1109/cvpr54509.2026.01328) |
+| CVPR 2026 · DOI | [Deformable Gaussian Occupancy: Decoupling Rigid and Nonrigid Motion with Factorized Distillation](https://doi.org/10.1109/cvpr54509.2026.02667) |
 | CVPR 2026 · DOI | [Generalizing Visual Geometry Priors to Sparse Gaussian Occupancy Prediction](https://doi.org/10.1109/cvpr54509.2026.02666) |
 | CVPR 2026 · DOI | [Learning Spatial-Temporal Consistency for 3D Semantic Scene Completion](https://doi.org/10.1109/cvpr54509.2026.02665) |
 | CVPR 2026 · DOI | [Monocular Open Vocabulary Occupancy Prediction for Indoor Scenes](https://doi.org/10.1109/cvpr54509.2026.02018) |
@@ -48,10 +50,15 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | ECCV 2026 | [YouTube-Occ: Learning Indoor 3D Semantic Occupancy Prediction from YouTube Videos](https://eccv.ecva.net/virtual/2026/poster/4091) |
 | ICRA 2026 · DOI | [Collaborative Learning of Local 3D Occupancy Prediction and Versatile Global Occupancy Mapping](https://doi.org/10.1109/icra57385.2026.11696196) |
 | ICRA 2026 · DOI | [ForecastOcc: Vision-based Semantic Occupancy Forecasting](https://doi.org/10.1109/icra57385.2026.11696893) |
+| ICRA 2026 · DOI | [GSRender: Deduplicated Occupancy Estimation via Weakly Supervised 3D Gaussian Splatting](https://doi.org/10.1109/icra57385.2026.11696286) |
 | ICRA 2026 · DOI | [HiMAP: History-aware Map-occupancy Prediction with Fallback](https://doi.org/10.1109/icra57385.2026.11696706) |
 | ICRA 2026 · DOI | [MemOcc: Hierarchical Memory for Indoor Continuous Occupancy Mapping](https://doi.org/10.1109/icra57385.2026.11696303) |
+| ICRA 2026 · DOI | [UnsOcc: 3D Semantic Occupancy Prediction in Unstructured Scene via Rendering Fusion](https://doi.org/10.1109/icra57385.2026.11697107) |
 | ICRA 2026 · DOI | [Vision-Based Panoptic Occupancy Prediction in Urban Environments](https://doi.org/10.1109/icra57385.2026.11697337) |
+| IROS 2026 · DOI | [OccTrack360: 4D Panoptic Occupancy Tracking from Surround-View Fisheye Cameras](https://doi.org/10.1109/iros61738.2026.11776538) |
+| IROS 2026 · DOI | [RayOcc: Occlusion-Aware Ray Occupancy Estimation via Gaussian Mixture Intensity](https://doi.org/10.1109/iros61738.2026.11777587) |
 | IROS 2026 · DOI | [Streaming Gaussian Encoding for 4D Panoptic Occupancy Tracking](https://doi.org/10.1109/iros61738.2026.11777244) |
+| IROS 2026 · DOI | [VG3S: Visual Geometry Grounded Gaussian Splatting for Semantic Occupancy Prediction](https://doi.org/10.1109/iros61738.2026.11777279) |
 | NeurIPS 2026 | [Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views](https://neurips.cc/virtual/2026/poster/149531) |
 | AAAI 2025 · DOI | [Achieving Speed-Accuracy Balance in Vision-based 3D Occupancy Prediction via Geometric-Semantic Disentanglement](https://doi.org/10.1609/aaai.v39i3.32358) |
 | AAAI 2025 · DOI | [Driving in the Occupancy World: Vision-Centric 4D Occupancy Forecasting and Planning via World Models for Autonomous Driving](https://doi.org/10.1609/aaai.v39i9.33010) |
@@ -128,6 +135,7 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | arXiv | [Occupancy Planar Patch: Incremental Probabilistic Bounded-Plane Reconstruction from LiDAR Data](https://arxiv.org/abs/2611.28403) |
 | arXiv | [OVM-Occ: Open-Vocabulary Monocular Occupancy Prediction via Geometry-Aware Vision-Language Distillation](https://arxiv.org/abs/2610.35312) |
 | arXiv | [Panoramic Multimodal Semantic Occupancy Prediction for Quadruped Robots](https://arxiv.org/abs/2603.13108) |
+| arXiv | [PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction](https://arxiv.org/abs/2612.50817) |
 | arXiv | [PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models](https://arxiv.org/abs/2611.37459) |
 | arXiv | [Rethinking 4D Occupancy Forecasting as Structured Scene Evolution](https://arxiv.org/abs/2612.47956) |
 | arXiv | [RiskWorld: Risk-Aware World Modeling with Flow-Guided Occupancy Evolution for Selective Trajectory Planning in Automated Driving](https://arxiv.org/abs/2609.18442) |
@@ -140,4 +148,5 @@ GitHub Actions scans public metadata daily. These are keyword matches. A confere
 | arXiv | [VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling](https://arxiv.org/abs/2611.20507) |
 | arXiv | [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](https://arxiv.org/abs/2612.40194) |
 | arXiv | [Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching](https://arxiv.org/abs/2612.05187) |
+| arXiv | [WorldOcc: Real-Time Counterfactual Simulation in 3D Occupancy for Autonomous Driving](https://arxiv.org/abs/2611.36881) |
 | arXiv | [Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occupancy Forecasting](https://arxiv.org/abs/2611.30573) |

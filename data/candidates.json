@@ -76,6 +76,16 @@
   ],
   [
     "CVPR 2026 · DOI",
+    "An Instance-Centric Panoptic Occupancy Prediction Benchmark for Autonomous Driving",
+    "https://doi.org/10.1109/cvpr54509.2026.01328"
+  ],
+  [
+    "CVPR 2026 · DOI",
+    "Deformable Gaussian Occupancy: Decoupling Rigid and Nonrigid Motion with Factorized Distillation",
+    "https://doi.org/10.1109/cvpr54509.2026.02667"
+  ],
+  [
+    "CVPR 2026 · DOI",
     "Generalizing Visual Geometry Priors to Sparse Gaussian Occupancy Prediction",
     "https://doi.org/10.1109/cvpr54509.2026.02666"
   ],
@@ -201,6 +211,11 @@
   ],
   [
     "ICRA 2026 · DOI",
+    "GSRender: Deduplicated Occupancy Estimation via Weakly Supervised 3D Gaussian Splatting",
+    "https://doi.org/10.1109/icra57385.2026.11696286"
+  ],
+  [
+    "ICRA 2026 · DOI",
     "HiMAP: History-aware Map-occupancy Prediction with Fallback",
     "https://doi.org/10.1109/icra57385.2026.11696706"
   ],
@@ -211,13 +226,33 @@
   ],
   [
     "ICRA 2026 · DOI",
+    "UnsOcc: 3D Semantic Occupancy Prediction in Unstructured Scene via Rendering Fusion",
+    "https://doi.org/10.1109/icra57385.2026.11697107"
+  ],
+  [
+    "ICRA 2026 · DOI",
     "Vision-Based Panoptic Occupancy Prediction in Urban Environments",
     "https://doi.org/10.1109/icra57385.2026.11697337"
   ],
   [
     "IROS 2026 · DOI",
+    "OccTrack360: 4D Panoptic Occupancy Tracking from Surround-View Fisheye Cameras",
+    "https://doi.org/10.1109/iros61738.2026.11776538"
+  ],
+  [
+    "IROS 2026 · DOI",
+    "RayOcc: Occlusion-Aware Ray Occupancy Estimation via Gaussian Mixture Intensity",
+    "https://doi.org/10.1109/iros61738.2026.11777587"
+  ],
+  [
+    "IROS 2026 · DOI",
     "Streaming Gaussian Encoding for 4D Panoptic Occupancy Tracking",
     "https://doi.org/10.1109/iros61738.2026.11777244"
+  ],
+  [
+    "IROS 2026 · DOI",
+    "VG3S: Visual Geometry Grounded Gaussian Splatting for Semantic Occupancy Prediction",
+    "https://doi.org/10.1109/iros61738.2026.11777279"
   ],
   [
     "NeurIPS 2026",
@@ -601,6 +636,11 @@
   ],
   [
     "arXiv",
+    "PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction",
+    "https://arxiv.org/abs/2612.50817"
+  ],
+  [
+    "arXiv",
     "PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models",
     "https://arxiv.org/abs/2611.37459"
   ],
@@ -658,6 +698,11 @@
     "arXiv",
     "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
     "https://arxiv.org/abs/2612.05187"
+  ],
+  [
+    "arXiv",
+    "WorldOcc: Real-Time Counterfactual Simulation in 3D Occupancy for Autonomous Driving",
+    "https://arxiv.org/abs/2611.36881"
   ],
   [
     "arXiv",
